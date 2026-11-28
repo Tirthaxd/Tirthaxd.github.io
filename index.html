@@ -1,0 +1,1682 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anindya Chanda Tirtha — Academic CV, Publications &amp; Portfolio</title>
+  <meta name="description" content="Academic website of Anindya Chanda Tirtha — photonics and semiconductor researcher, B.Sc. in EEE (MIST, CGPA 3.78/4.00). First-author work on PCF-SPR fiber-optic biosensors; prospective Ph.D. student in Optics and Photonics (Fall 2027)." />
+  <meta name="author" content="Anindya Chanda Tirtha" />
+  <link rel="canonical" href="https://tirthaxd.github.io/" />
+  <meta property="og:title" content="Anindya Chanda Tirtha — Academic CV &amp; Research Portfolio" />
+  <meta property="og:description" content="Photonics &amp; Semiconductor Researcher | B.Sc. in EEE, MIST | Elsevier Results in Optics &amp; IEEE publications" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tirthaxd.github.io/" />
+  <meta property="og:image" content="https://tirthaxd.github.io/portrait.webp" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%23201B1B'/><text x='50' y='66' font-family='Arial,sans-serif' font-size='44' font-weight='bold' fill='%235BC0EB' text-anchor='middle'>AT</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <script src="chart.umd.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="theme.css" />
+  <meta name="theme-color" content="#04060d" />
+  <script>try{if(localStorage.getItem('anindya_portfolio_theme')!=='light')document.documentElement.classList.add('dark')}catch(e){document.documentElement.classList.add('dark')}</script>
+</head>
+<body class="bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-blue-600 selection:text-white transition-colors duration-200 min-h-screen flex flex-col">
+
+  <!-- =====================================================================
+       FIXED DARK CHARCOAL TOP NAVIGATION BAR
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-charcoal-900 text-white border-b border-white/10 shadow-md no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-4">
+      
+      <!-- Top-Left Site Title -->
+      <div class="flex items-center gap-3">
+        <button onclick="switchSitePage('cv')" class="text-left group focus:outline-none flex items-center gap-2.5">
+          <span class="w-7 h-7 rounded bg-white/10 border border-white/20 flex items-center justify-center font-mono text-xs font-bold text-sky-300 group-hover:bg-sky-500 group-hover:text-white transition-colors">AT</span>
+          <span class="text-base sm:text-lg font-semibold tracking-tight text-white group-hover:text-sky-300 transition-colors">Anindya Chanda Tirtha</span>
+        </button>
+      </div>
+
+      <!-- Top-Right Navigation Tabs + Search & Utility Icons -->
+      <div class="flex items-center gap-1 sm:gap-2">
+        <nav aria-label="Primary Page Navigation" class="hidden md:flex items-center gap-1 text-sm text-slate-300">
+          <button onclick="switchSitePage('about')" id="topNav_about" class="px-3 py-4 hover:text-white transition-colors">
+            About
+          </button>
+          <button onclick="switchSitePage('cv')" id="topNav_cv" class="px-3 py-4 hover:text-white transition-colors nav-tab-active">
+            CV
+          </button>
+          <button onclick="switchSitePage('publications')" id="topNav_publications" class="px-3 py-4 hover:text-white transition-colors">
+            Publication and projects
+          </button>
+          <button onclick="switchSitePage('certificates')" id="topNav_certificates" class="px-3 py-4 hover:text-white transition-colors">
+            Certificates &amp; gallery
+          </button>
+          <button onclick="switchSitePage('contact')" id="topNav_contact" class="px-3 py-4 hover:text-white transition-colors">
+            Contact
+          </button>
+        </nav>
+
+        <!-- Search Icon Button (Google Sites style) -->
+        <button onclick="toggleSearchBar()" aria-label="Search site content" class="p-2 rounded-full text-slate-300 hover:text-white hover:bg-white/10 transition-colors" title="Search CV, papers, projects &amp; skills">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path stroke-linecap="round" d="M21 21l-4.35-4.35"></path></svg>
+        </button>
+
+        <!-- View All-In-One vs Multi-Page Toggle -->
+        <button onclick="toggleAllPagesMode()" id="allPagesModeBtn" class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded text-[11px] font-mono bg-white/10 hover:bg-white/20 text-sky-300 border border-white/15 transition-colors" title="Toggle between tabbed pages or continuous scroll">
+          <span>View: Tabbed</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button onclick="toggleTheme()" id="themeToggleBtn" aria-label="Toggle Dark/Light Mode" class="p-2 rounded-full text-slate-300 hover:text-white hover:bg-white/10 transition-colors" title="Switch Light/Dark background">
+          <svg class="w-4 h-4 hidden dark:block text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>
+          <svg class="w-4 h-4 block dark:hidden text-slate-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Trigger -->
+        <button onclick="toggleMobileMenu()" id="mobileMenuBtn" aria-label="Open Navigation Menu" class="md:hidden p-2 rounded text-slate-200 hover:bg-white/10">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Site-Wide Search Bar -->
+    <div id="siteSearchBar" class="hidden bg-charcoal-800 border-t border-white/10 px-4 py-3">
+      <div class="max-w-4xl mx-auto flex items-center gap-3">
+        <svg class="w-4 h-4 text-sky-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path stroke-linecap="round" d="M21 21l-4.35-4.35"></path></svg>
+        <input type="text" id="siteSearchInput" oninput="handleSiteSearch(this.value)" placeholder="Search across CV, publications, projects, tools (e.g., COMSOL, Cadence, 90 nm, SPR, Dean's List, IEEE)..." class="w-full bg-transparent text-sm text-white placeholder-slate-400 focus:outline-none" />
+        <button onclick="toggleSearchBar()" class="text-xs font-mono text-slate-400 hover:text-white">Close</button>
+      </div>
+      <div id="siteSearchResults" class="max-w-4xl mx-auto mt-2 hidden bg-charcoal-950 rounded-lg border border-white/10 p-3 max-h-60 overflow-y-auto text-xs space-y-2"></div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenuDrawer" class="hidden md:hidden bg-charcoal-800 border-t border-white/10 px-4 py-3 space-y-1 text-sm">
+      <button onclick="switchSitePage('about'); closeMobileMenu();" class="block w-full text-left px-3 py-2 rounded hover:bg-white/10">About</button>
+      <button onclick="switchSitePage('cv'); closeMobileMenu();" class="block w-full text-left px-3 py-2 rounded hover:bg-white/10 font-semibold text-sky-300">CV (Academic &amp; Professional Resume)</button>
+      <button onclick="switchSitePage('publications'); closeMobileMenu();" class="block w-full text-left px-3 py-2 rounded hover:bg-white/10">Publication and projects</button>
+      <button onclick="switchSitePage('certificates'); closeMobileMenu();" class="block w-full text-left px-3 py-2 rounded hover:bg-white/10">Certificates &amp; gallery</button>
+      <button onclick="switchSitePage('contact'); closeMobileMenu();" class="block w-full text-left px-3 py-2 rounded hover:bg-white/10">Contact</button>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       SIGNATURE DARK HERO BANNER
+       Left: Headshot Portrait | Right: Bold Uppercase Two-Tone Name, Tagline,
+       Position & Education, Contact Info, and Academic Social Icon Badges
+       ===================================================================== -->
+  <section id="home" class="bg-charcoal-900 text-white border-b border-charcoal-700 py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+        
+        <!-- Left Column: Framed Headshot Photograph (4 cols) -->
+        <div class="md:col-span-4 flex flex-col items-center md:items-start">
+          <div class="relative w-52 sm:w-60 aspect-[4/5] rounded-md overflow-hidden border-2 border-white/20 shadow-2xl bg-charcoal-800 cursor-pointer group" onclick="openLightboxByKey('portrait')" title="Click to enlarge personal portrait">
+            <img src="portrait.webp" alt="Portrait of Anindya Chanda Tirtha" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300" />
+            <div class="absolute inset-x-0 bottom-0 bg-black/70 text-[10px] font-mono text-center py-1 text-slate-200 opacity-0 group-hover:opacity-100 transition-opacity">
+              Click to enlarge portrait
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Bold Two-Tone Name, Tagline, Affiliation & Social Icons (8 cols) -->
+        <div class="md:col-span-8 text-center md:text-left space-y-3.5">
+          
+          <!-- Extra-Bold Uppercase Name: White + Light Blue Highlight -->
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold uppercase tracking-tight leading-none">
+            <span class="text-white">ANINDYA CHANDA</span>
+            <span class="text-[#5BC0EB]"> TIRTHA</span>
+          </h1>
+
+          <!-- Tagline -->
+          <p class="text-base sm:text-lg font-medium text-slate-200 tracking-wide">
+            Photonics &amp; Semiconductor Researcher — Prospective Ph.D. Student in Optics &amp; Photonics (Fall 2027)
+          </p>
+
+          <!-- Current Position & Education Summary -->
+          <div class="space-y-1 text-xs sm:text-sm text-slate-300 leading-relaxed pt-1">
+            <p>
+              Former <strong class="text-white font-semibold">Chapter Chair</strong>, IEEE EDS MIST SBC &amp; <strong class="text-white font-semibold">General Secretary</strong>, MIST Robotics Club
+            </p>
+            <p>
+              <strong class="text-[#5BC0EB] font-semibold">B.Sc. in Electrical and Electronic Engineering (EEE)</strong>, Military Institute of Science and Technology (MIST), Bangladesh (<span class="font-mono text-white">CGPA: 3.78/4.00 • Two-Time Dean's List Awardee</span>)
+            </p>
+          </div>
+
+          <!-- Contact Line -->
+          <div class="pt-1 text-xs sm:text-sm font-mono text-slate-300 flex flex-wrap items-center justify-center md:justify-start gap-x-4 gap-y-1">
+            <a href="mailto:anindyatirtha5@gmail.com" class="hover:text-[#5BC0EB] transition-colors flex items-center gap-1.5">
+              <span>✉ anindyatirtha5@gmail.com</span>
+            </a>
+            <span class="text-slate-500">|</span>
+            <span>📍 Dhaka, Bangladesh</span>
+          </div>
+
+          <!-- Academic & Social Platform Icon Row + Quick Action Buttons -->
+          <div class="pt-3 flex flex-wrap items-center justify-center md:justify-start gap-2.5">
+            <!-- Google Scholar -->
+            <a href="https://scholar.google.com/citations?hl=en&user=vTdeNjoAAAAJ&view_op=list_works&authuser=1&sortby=pubdate" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-white/10 hover:bg-[#5BC0EB] hover:text-charcoal-950 text-white text-xs font-medium border border-white/15 transition-all" title="Google Scholar Profile">
+              <svg class="w-4 h-4 text-[#5BC0EB] group-hover:text-charcoal-950" fill="currentColor" viewBox="0 0 24 24"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z"/></svg>
+              <span>Google Scholar</span>
+            </a>
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/anindya-chanda-tirtha-705a87417/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-white/10 hover:bg-[#5BC0EB] hover:text-charcoal-950 text-white text-xs font-medium border border-white/15 transition-all" title="LinkedIn Profile">
+              <svg class="w-4 h-4 text-[#5BC0EB]" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <!-- GitHub -->
+            <a href="https://github.com/Tirthaxd" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-white/10 hover:bg-[#5BC0EB] hover:text-charcoal-950 text-white text-xs font-medium border border-white/15 transition-all" title="GitHub Profile">
+              <svg class="w-4 h-4 text-[#5BC0EB]" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              <span>GitHub</span>
+            </a>
+
+            <!-- Inspect Original 3-Page CV PDF -->
+            <a href="Anindya_Chanda_Tirtha_CV.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded bg-[#5BC0EB] hover:bg-sky-300 text-charcoal-950 text-xs font-bold shadow transition-all">
+              <span>📄 Download CV (PDF)</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Page Sub-Navigation Bar (Lets visitors see which page they are viewing and switch effortlessly) -->
+      <div class="mt-8 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 text-xs no-print">
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="font-mono uppercase text-[10px] text-slate-400 mr-1">Active Page View:</span>
+          <button onclick="switchSitePage('about')" id="subPill_about" class="px-3 py-1 rounded-full bg-white/10 text-slate-300 hover:bg-white/20 transition-colors">1. About</button>
+          <button onclick="switchSitePage('cv')" id="subPill_cv" class="px-3 py-1 rounded-full bg-[#5BC0EB] text-charcoal-950 font-bold transition-colors">2. CV (Long-Form Resume)</button>
+          <button onclick="switchSitePage('publications')" id="subPill_publications" class="px-3 py-1 rounded-full bg-white/10 text-slate-300 hover:bg-white/20 transition-colors">3. Publication &amp; Projects</button>
+          <button onclick="switchSitePage('certificates')" id="subPill_certificates" class="px-3 py-1 rounded-full bg-white/10 text-slate-300 hover:bg-white/20 transition-colors">4. Certificates &amp; Gallery</button>
+          <button onclick="switchSitePage('contact')" id="subPill_contact" class="px-3 py-1 rounded-full bg-white/10 text-slate-300 hover:bg-white/20 transition-colors">5. Contact</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       MAIN CONTENT CONTAINER
+       Supports tabbed page switching (About | CV |
+       Publication and projects | Certificates | Contact) and Continuous Mode
+       ===================================================================== -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
+
+    <!-- ===================================================================
+         PAGE 1: ABOUT PAGE
+         =================================================================== -->
+    <div id="pageView_about" class="page-view hidden space-y-8">
+      
+      <div class="space-y-4">
+        <h2 class="text-2xl sm:text-3xl font-bold section-heading-red">
+          Hi, welcome to my page.
+        </h2>
+        <div class="gsites-divider"></div>
+
+        <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+          I am <strong class="font-semibold text-slate-900 dark:text-white">Anindya Chanda Tirtha</strong>, an <strong class="font-semibold text-slate-900 dark:text-white">Electrical and Electronic Engineering (EEE)</strong> graduate from the Military Institute of Science and Technology (MIST), Dhaka, Bangladesh. I am applying for <strong class="text-[#8B1E1E] dark:text-red-400">Ph.D. positions in Optics &amp; Photonics (Fall 2027)</strong>, where I hope to contribute to research aligned with my core interests in <span class="role-blue">Fiber &amp; Integrated Photonics and Optical Biosensing (PCF-SPR, SOI/SOS slot waveguides)</span>, <span class="role-blue">Full-Custom CMOS VLSI &amp; Integrated Circuit Design</span>, <span class="role-blue">Semiconductor Device Modeling</span>, and <span class="role-blue">Applied Machine Learning for EDA &amp; Signal Processing</span>.
+        </p>
+
+        <!-- Bulleted introduction -->
+        <ul class="list-disc pl-5 space-y-2.5 text-sm sm:text-base text-slate-800 dark:text-slate-200 leading-relaxed">
+          <li>
+            <strong>Undergraduate Education:</strong> Completed my <span class="role-blue">B.Sc. in Electrical and Electronic Engineering (EEE)</span> from the <a href="https://mist.ac.bd" target="_blank" rel="noopener noreferrer" class="underline hover:text-blue-600">Military Institute of Science and Technology (MIST)</a>, Dhaka, Bangladesh (2022–June 2026), graduating with a <span class="role-blue">CGPA of 3.78 out of 4.00</span> and earning the <strong class="text-slate-900 dark:text-white">MIST Dean's List Award</strong> <strong class="text-slate-900 dark:text-white">twice</strong> (3.83/4.00 in 3rd Year, and 3.78/4.00 on the Dean's List 2025).
+          </li>
+          <li>
+            <strong>Research Focus &amp; First-Author Publication:</strong> My primary research investigates <span class="role-blue">Photonic Crystal Fiber (PCF)-based Surface Plasmon Resonance (SPR) biosensors</span>, <span class="role-blue">full-custom 90 nm CMOS VLSI circuit design</span>, and <span class="role-blue">applied machine learning for circuit &amp; vision systems</span>. My first-author research paper on a high-sensitivity gold-coated D-shaped PCF-SPR biosensor for cancer cell and malaria detection is published in <a href="https://doi.org/10.1016/j.rio.2026.101095" target="_blank" rel="noopener noreferrer" class="role-blue underline">Elsevier <em>Results in Optics</em> (Vol. 24, Art. 101095)</a>.
+          </li>
+          <li>
+            <strong>Conference Contributions:</strong> Co-authored <strong>3 peer-reviewed IEEE international conference papers</strong> presented and published in <span class="role-blue">IEEE ICCIT 2025</span> (Low-Power LECTOR-Based Current-Starved VCO in 90 nm CMOS), <span class="role-blue">IEEE QPAIN 2026</span> (Deep Learning Schematic-to-Netlist Conversion), and <span class="role-blue">IEEE ECCE 2025</span> (Depth-PVT Vision Transformer).
+          </li>
+          <li>
+            <strong>Current Internship &amp; Industrial Exposure:</strong> Currently serving as an <span class="role-blue">Intern in the Instrument–E+H (Endress+Hauser) Department</span> at <strong class="text-slate-900 dark:text-white">Hayati Soft Corporation (A Sister Concern of Goni Group)</strong> since November 2026, working on industrial instrumentation quotation preparation, SFDC CRM management for Endress+Hauser, ERP management, and project management. Previously completed hands-on semiconductor physical design and verification training at <strong class="text-slate-900 dark:text-white">Ulkasemi Pvt. Limited</strong> and <strong class="text-slate-900 dark:text-white">Neural Semiconductor Limited</strong> (May 2025), and SMT/PCB manufacturing attachment at <strong class="text-slate-900 dark:text-white">Walton Hi-Tech Industries PLC</strong> (June 2025).
+          </li>
+          <li>
+            <strong>Leadership &amp; Community Stewardship:</strong> Served as Founding Member &amp; <span class="role-blue">Chapter Chair</span> of the IEEE Electron Devices Society (EDS) MIST Student Branch Chapter, <span class="role-blue">General Secretary</span> of the MIST Robotics Club, <span class="role-blue">Treasurer</span> of the IEEE MIST Student Branch, and <span class="role-blue">Ambassador</span> for IEEE Bangladesh Section Conferences 2025 &amp; Ulkasemi Pvt. Ltd.
+          </li>
+          <li>
+            <strong>Graduate Study &amp; Research Motivation:</strong> Seeking a fully funded <strong>Ph.D. in Optics &amp; Photonics</strong> beginning Fall 2027, focused on fiber and integrated photonic devices for sensing, with longer-term interest in photonics R&amp;D.
+          </li>
+        </ul>
+
+        <!-- Professional Statement Blockquote -->
+        <blockquote class="mt-6 p-4 rounded-lg bg-slate-50 dark:bg-slate-900 border-l-4 border-[#8B1E1E] text-sm sm:text-base italic font-serif text-slate-700 dark:text-slate-300">
+          "Driven by the intersection of engineering, research, and emerging technologies, I aim to develop practical solutions to complex engineering challenges while contributing to meaningful scientific advancement."
+        </blockquote>
+
+        <!-- Verified Numerical Summary Strip -->
+        <div class="pt-4 grid grid-cols-2 sm:grid-cols-5 gap-3 text-center">
+          <div class="p-3.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900">
+            <div class="text-2xl font-extrabold text-[#8B1E1E] dark:text-red-400">3.78<span class="text-xs font-normal text-slate-500">/4.00</span></div>
+            <div class="text-xs font-semibold text-slate-700 dark:text-slate-300 mt-0.5">B.Sc. EEE CGPA</div>
+          </div>
+          <div class="p-3.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900">
+            <div class="text-2xl font-extrabold role-blue">1</div>
+            <div class="text-xs font-semibold text-slate-700 dark:text-slate-300 mt-0.5">1st-Author Journal</div>
+          </div>
+          <div class="p-3.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900">
+            <div class="text-2xl font-extrabold role-blue">3</div>
+            <div class="text-xs font-semibold text-slate-700 dark:text-slate-300 mt-0.5">IEEE Conf. Papers</div>
+          </div>
+          <div class="p-3.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900">
+            <div class="text-2xl font-extrabold text-[#8B1E1E] dark:text-red-400">6+</div>
+            <div class="text-xs font-semibold text-slate-700 dark:text-slate-300 mt-0.5">Core Projects</div>
+          </div>
+          <div class="col-span-2 sm:col-span-1 p-3.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900">
+            <div class="text-2xl font-extrabold role-blue">5</div>
+            <div class="text-xs font-semibold text-slate-700 dark:text-slate-300 mt-0.5">Leadership Roles</div>
+          </div>
+        </div>
+
+        <!-- Call-to-action buttons -->
+        <div class="pt-4 flex flex-wrap items-center gap-3">
+          <button onclick="switchSitePage('cv')" class="px-6 py-2.5 rounded bg-charcoal-900 hover:bg-charcoal-800 dark:bg-blue-600 dark:hover:bg-blue-500 text-white text-sm font-semibold shadow transition-colors">
+            View Full Web CV →
+          </button>
+          <button onclick="switchSitePage('publications')" class="px-6 py-2.5 rounded border border-slate-300 dark:border-slate-700 hover:border-blue-600 text-slate-800 dark:text-slate-200 text-sm font-semibold transition-colors">
+            Explore Publications &amp; Projects →
+          </button>
+          <button onclick="openDocumentCenter('cv')" class="px-4 py-2.5 rounded text-blue-700 dark:text-blue-400 hover:underline text-sm font-medium">
+            Inspect 3-Page PDF CV ↗
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         PAGE 2: CV PAGE (DEFAULT LANDING VIEW )
+         Clean White Background | Thin Horizontal Dividers | Bold Dark Red
+         Section Headers | Royal Blue Dates & Subheaders | Affiliation Logos
+         =================================================================== -->
+    <div id="pageView_cv" class="page-view space-y-10">
+
+      <!-- CV note -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-red-50/60 dark:bg-red-950/20 border-l-4 border-[#8B1E1E] px-4 py-3 rounded-r">
+        <p class="text-xs sm:text-sm font-medium text-[#8B1E1E] dark:text-red-300">
+          <strong>NB:</strong> This is a comprehensive web version of my academic and engineering curriculum vitae. For the formatted 3-page document, click <strong>"Inspect 3-Page PDF CV"</strong> on the right.
+        </p>
+        <div class="flex items-center gap-2 shrink-0">
+          <button onclick="openDocumentCenter('cv')" class="px-3 py-1.5 rounded bg-[#8B1E1E] hover:bg-red-800 text-white text-xs font-semibold transition-colors">
+            Inspect 3-Page PDF CV
+          </button>
+          <button onclick="window.print()" class="px-3 py-1.5 rounded bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs font-mono text-slate-700 dark:text-slate-200 hover:border-blue-500">
+            Print CV
+          </button>
+        </div>
+      </div>
+
+      <!-- 1. RESEARCH INTERESTS & SPECIALIZATION -->
+      <section class="space-y-3">
+        <h2 class="text-xl sm:text-2xl section-heading-red uppercase tracking-wide">
+          Research Interests &amp; Specialization
+        </h2>
+        <div class="gsites-divider"></div>
+        <ul class="list-disc pl-5 space-y-1.5 text-sm sm:text-base text-slate-800 dark:text-slate-200">
+          <li><span class="role-blue">Nanophotonics &amp; Optical Biosensing:</span> Photonic Crystal Fiber (PCF) sensors, Surface Plasmon Resonance (SPR), Silicon-on-Insulator (SOI) &amp; SOS slot waveguides, Finite Element Method (FEM) computational electromagnetics.</li>
+          <li><span class="role-blue">VLSI &amp; Semiconductor Integrated Circuits:</span> Full-custom 90 nm CMOS schematic &amp; physical layout (DRC/LVS), ultra-low-power leakage control (LECTOR), current-starved VCOs, Configurable Logic Blocks (CLB), and RTL-to-GDSII physical design flows.</li>
+          <li><span class="role-blue">Applied Machine Learning &amp; Signal Processing:</span> Deep-learning-assisted EDA schematic-to-netlist automation (YOLOv8/v9), Vision Transformers for depth perception (Depth-PVT), and acoustic FFT/cross-correlation DSP pipelines.</li>
+          <li><span class="role-blue">Power &amp; Electronic Systems:</span> ETAP power network load-flow modeling, renewable solar PV integration, and automated Surface Mount Technology (SMT) PCB manufacturing.</li>
+        </ul>
+      </section>
+
+      <!-- 2. EDUCATIONAL QUALIFICATIONS -->
+      <section id="about" class="space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xl sm:text-2xl section-heading-red uppercase tracking-wide">
+            Educational Qualifications
+          </h2>
+          <button onclick="openLightboxByKey('bsc_cert')" class="text-xs font-mono role-blue hover:underline">
+            [View Official B.Sc. Certificate ↗]
+          </button>
+        </div>
+        <div class="gsites-divider"></div>
+
+        <div class="space-y-6">
+          <!-- BSc -->
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                Bachelor of Science in Electrical and Electronic Engineering (EEE)
+              </h3>
+              <span class="text-xs sm:text-sm font-mono role-blue">2022 – June 2026 (Session 2021–2022)</span>
+            </div>
+            <p class="text-sm font-medium text-slate-700 dark:text-slate-300">
+              Military Institute of Science and Technology (MIST), affiliated with Bangladesh University of Professionals (BUP), Dhaka, Bangladesh
+            </p>
+            <ul class="list-disc pl-5 pt-1 space-y-1 text-sm text-slate-700 dark:text-slate-300">
+              <li>
+                <strong>Cumulative GPA:</strong> <span class="role-blue">3.78 / 4.00</span> (Result Published: 25 June 2026).
+              </li>
+              <li>
+                <strong>Academic Distinction:</strong> <strong class="text-slate-900 dark:text-white">MIST Dean's List Award</strong>, Faculty of Electrical, Electronic and Communication Engineering (earned <span class="role-blue">CGPA 3.83 / 4.00</span> in academic session 2021–22; Certificate issued Oct 06, 2025).
+                <button onclick="openLightboxByKey('deans_list')" class="ml-1 text-xs font-mono role-blue underline">[View Dean's List Certificate]</button>
+              </li>
+              <li>
+                <strong>Second Dean's List Award:</strong> <strong class="text-slate-900 dark:text-white">MIST Dean's List 2025</strong>, Faculty of Electrical, Electronic and Communication Engineering (<span class="role-blue">CGPA 3.78 / 4.00</span>; Certificate dated 02 Nov 2026, Ref. MIST/Aca/161/2025) &mdash; recognised as a <strong class="text-slate-900 dark:text-white">two-time Dean's List awardee</strong>.
+                <button onclick="openLightboxByKey('deans_list_2')" class="ml-1 text-xs font-mono role-blue underline">[View 2nd Dean's List Certificate]</button>
+              </li>
+              <li>
+                <strong>Key Advanced Coursework:</strong> VLSI Circuit Design, Solid State Devices, Optoelectronics &amp; Photonics, Digital Logic Design, Signals &amp; Systems, Analog Integrated Circuits, Communication Systems, Electromagnetic Fields &amp; Waves.
+              </li>
+            </ul>
+          </div>
+
+          <!-- HSC -->
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">
+                Higher Secondary Certificate (HSC), Science Group
+              </h3>
+              <span class="text-xs sm:text-sm font-mono role-blue">2019 – 2021</span>
+            </div>
+            <p class="text-sm font-medium text-slate-700 dark:text-slate-300">
+              Birshreshtha Noor Mohammad Public College (BNMPC), Dhaka, Bangladesh
+            </p>
+            <ul class="list-disc pl-5 pt-1 text-sm text-slate-700 dark:text-slate-300">
+              <li><strong>Result:</strong> <span class="role-blue">GPA 5.00 / 5.00</span> (Recipient of <strong>Government Board Merit Scholarship 2021</strong>).</li>
+            </ul>
+          </div>
+
+          <!-- SSC -->
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">
+                Secondary School Certificate (SSC), Science Group
+              </h3>
+              <span class="text-xs sm:text-sm font-mono role-blue">2011 – 2019</span>
+            </div>
+            <p class="text-sm font-medium text-slate-700 dark:text-slate-300">
+              Ideal School and College, Dhaka, Bangladesh
+            </p>
+            <ul class="list-disc pl-5 pt-1 text-sm text-slate-700 dark:text-slate-300">
+              <li><strong>Result:</strong> <span class="role-blue">GPA 5.00 / 5.00</span> (Recipient of <strong>Government Board Merit Scholarship 2019</strong>).</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. PROFESSIONAL APPOINTMENTS, LEADERSHIP & INDUSTRIAL EXPERIENCE -->
+      <section id="experience" class="space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl sm:text-2xl section-heading-red uppercase tracking-wide">
+            Professional Appointments, Industrial Training &amp; Leadership
+          </h2>
+          <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+            <button onclick="openLightboxByKey('lor_mist')" class="role-blue hover:underline">
+              [View HOD LoR: IEEE ↗]
+            </button>
+            <span class="text-slate-400">•</span>
+            <button onclick="openLightboxByKey('robolution_lor')" class="role-blue hover:underline">
+              [View HOD LoR: ROBOLUTION ↗]
+            </button>
+          </div>
+        </div>
+        <div class="gsites-divider"></div>
+
+        <div id="cvExperienceList" class="space-y-5">
+
+          <!-- Current Internship: Hayati Soft Corporation (Goni Group) -->
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">
+                Intern — Instrumentation Engineering (Instrument–E+H Department) <span class="text-slate-500 font-normal">— Hayati Soft Corporation (A Sister Concern of Goni Group), Gulshan-1, Dhaka</span>
+              </h3>
+              <span class="text-xs sm:text-sm font-mono role-blue">Nov. 2026 – Present</span>
+            </div>
+            <ul class="list-disc pl-5 text-sm text-slate-700 dark:text-slate-300 space-y-1">
+              <li><strong>SFDC &amp; ERP Management:</strong> Managed Salesforce (SFDC) CRM workflows, opportunity tracking, and client pipelines for <strong>Endress+Hauser (E+H)</strong> industrial instrumentation alongside day-to-day <strong>Enterprise Resource Planning (ERP)</strong> operations.</li>
+              <li><strong>Instrumentation Quotation &amp; Technical Specification:</strong> Trained in and actively contributed to preparing technical-commercial quotations for industrial process instrumentation (flow, level, pressure, and temperature measurement devices), reviewing product datasheets, and supporting instrument selection and sizing against client specifications.</li>
+              <li><strong>Project Management &amp; Engineering Coordination:</strong> Learned and applied instrumentation project management practices—including order lifecycle coordination, technical documentation, deliverable scheduling, and cross-functional reporting under departmental supervision.</li>
+            </ul>
+          </div>
+          
+          <!-- Industrial Training 1 -->
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">
+                IC Physical Design &amp; Design Verification Trainee <span class="text-slate-500 font-normal">— Ulkasemi Pvt. Limited &amp; Neural Semiconductor Limited</span>
+              </h3>
+              <span class="text-xs sm:text-sm font-mono role-blue">May 2025 (May 12 – May 23, 2025)</span>
+            </div>
+            <ul class="list-disc pl-5 text-sm text-slate-700 dark:text-slate-300 space-y-1">
+              <li>Completed intensive industrial training programs at <strong>Ulkasemi Pvt. Limited</strong> (Analog Design, Digital Design, Design Verification, Standard Cell Circuit Design, Custom Layout, and IC Physical Design; certified May 23, 2025) and <strong>Neural Semiconductor Limited</strong> (May 12–16, 2025).
+                <button onclick="openLightboxByKey('ulkasemi_training')" class="ml-1 text-xs font-mono role-blue underline">[View Ulkasemi Training Certificate]</button>
+                <button onclick="openLightboxByKey('nsl_training')" class="ml-1 text-xs font-mono role-blue underline">[View Neural Semiconductor Certificate]</button>
+              </li>
+              <li>Gained practical knowledge of commercial RTL-to-GDSII physical implementation, custom layout verification (DRC/LVS), standard cell methodologies, floorplanning, clock tree synthesis (CTS), routing congestion mitigation, and static timing analysis (STA).</li>
+            </ul>
+          </div>
+
+          <!-- Industrial Training 2 -->
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">
+                Industrial Attachment Trainee (Electronics Manufacturing) <span class="text-slate-500 font-normal">— Walton Hi-Tech Industries PLC, Gazipur</span>
+              </h3>
+              <span class="text-xs sm:text-sm font-mono role-blue">June 2025</span>
+            </div>
+            <ul class="list-disc pl-5 text-sm text-slate-700 dark:text-slate-300 space-y-1">
+              <li>Studied automated Surface Mount Technology (SMT) assembly, high-volume multilayer PCB manufacturing lines, automated optical inspection (AOI), and industrial quality assurance protocols.</li>
+            </ul>
+          </div>
+
+          <!-- Leadership 1: IEEE EDS Chair -->
+          <div id="leadership" class="space-y-1 pt-2">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">
+                Chapter Chair &amp; Founding Member <span class="text-slate-500 font-normal">— IEEE Electron Devices Society (EDS), MIST Student Branch Chapter</span>
+              </h3>
+              <span class="text-xs sm:text-sm font-mono role-blue">Aug. 2025 – 2026</span>
+            </div>
+            <ul class="list-disc pl-5 text-sm text-slate-700 dark:text-slate-300 space-y-1">
+              <li>Organized technical seminars, hands-on semiconductor and VLSI workshops, and distinguished lectures for undergraduate students and researchers at MIST.
+                <button onclick="openLightboxByKey('eds_chair')" class="ml-1 text-xs font-mono role-blue underline">[View Executive Chair Poster]</button>
+              </li>
+              <li>Served as key Organizer of the flagship event <em>"Empowering the Next Generation of Semiconductor Leaders"</em> jointly organized by the IEEE MIST Student Branch and its Affinity Groups &amp; Chapters on 4th September 2025.
+                <button onclick="openLightboxByKey('semiconductor_org')" class="ml-1 text-xs font-mono role-blue underline">[View Semiconductor Leaders Organizer Certificate]</button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Leadership 2: MIST Robotics Club GS -->
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">
+                General Secretary (Presidency Panel) <span class="text-slate-500 font-normal">— MIST Robotics Club</span>
+              </h3>
+              <span class="text-xs sm:text-sm font-mono role-blue">Jun. 2025 – 2026</span>
+            </div>
+            <ul class="list-disc pl-5 text-sm text-slate-700 dark:text-slate-300 space-y-1">
+              <li>Directed club operations, coordinated technical training modules, and mentored students in microcontroller interfacing, sensor integration, and circuit design.
+                <button onclick="openLightboxByKey('mrc_gs_poster')" class="ml-1 text-xs font-mono role-blue underline">[View General Secretary Poster]</button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Leadership 3: IEEE MIST SB Treasurer -->
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">
+                Treasurer <span class="text-slate-500 font-normal">— IEEE MIST Student Branch</span>
+              </h3>
+              <span class="text-xs sm:text-sm font-mono role-blue">Jul. 2025 – 2026</span>
+            </div>
+            <ul class="list-disc pl-5 text-sm text-slate-700 dark:text-slate-300 space-y-1">
+              <li>Managed event budgeting, financial auditing, and executive coordination for departmental workshops, technical symposiums, and outreach events.
+                <button onclick="openLightboxByKey('ieee_treasurer_poster')" class="ml-1 text-xs font-mono role-blue underline">[View IEEE ExComm Treasurer Poster]</button>
+                <button onclick="openLightboxByKey('lor_mist')" class="ml-1 text-xs font-mono role-blue underline">[View HOD Endorsement Letter (IEEE)]</button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Leadership 4: Robolution LFR Lead -->
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">
+                Segment Organizing Lead (Line Follower Robot) &amp; Core Organizer <span class="text-slate-500 font-normal">— ROBOLUTION 2025 (MIST National Robotics Festival)</span>
+              </h3>
+              <span class="text-xs sm:text-sm font-mono role-blue">27–28 Nov. 2025</span>
+            </div>
+            <ul class="list-disc pl-5 text-sm text-slate-700 dark:text-slate-300 space-y-1">
+              <li>Led track architecture design, technical rule formulation, and real-time evaluation for <strong>53 competing national teams (200+ LFR participants)</strong>, while coordinating logistics, sponsor outreach, and participant flow across the 12-segment national festival hosting <strong>2,000+ participants</strong>.
+                <button onclick="openLightboxByKey('robolution_lor')" class="ml-1 text-xs font-mono role-blue underline">[View HOD Recommendation Letter (ROBOLUTION 2025)]</button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Leadership 5: Ambassadors & Volunteering -->
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">
+                Conference &amp; Industry Ambassador Roles <span class="text-slate-500 font-normal">— IEEE Bangladesh Section &amp; ULKASEMI Pvt. Limited</span>
+              </h3>
+              <span class="text-xs sm:text-sm font-mono role-blue">2024 – 2025</span>
+            </div>
+            <ul class="list-disc pl-5 text-sm text-slate-700 dark:text-slate-300 space-y-1">
+              <li><strong>Ambassador, IEEE Bangladesh Section Conferences 2025</strong> (ICCIT, BECITHCON, PEEIACON, SPICSCON, RAAICON, WIECON-ECE). <button onclick="openLightboxByKey('ieee_bds_ca')" class="text-xs font-mono role-blue underline">[View Certificate]</button></li>
+              <li><strong>Campus Ambassador, ULKASEMI Pvt. Limited (2025)</strong> — Selected Campus Ambassador representing MIST; featured on Ulkasemi's official social media and facilitated semiconductor industry-academia outreach.
+                <button onclick="openLightboxByKey('ulkasemi_ambassador')" class="ml-1 text-xs font-mono role-blue underline">[View Onboarding Group Photo]</button>
+                <a href="https://www.facebook.com/ulkasemipvtlimited/posts/%F0%9D%90%82%F0%9D%90%9A%F0%9D%90%A6%F0%9D%90%A9%F0%9D%90%AE%F0%9D%90%AC-%F0%9D%90%80%F0%9D%90%A6%F0%9D%90%9B%F0%9D%90%9A%F0%9D%90%AC%F0%9D%90%AC%F0%9D%90%9A%F0%9D%90%9D%F0%9D%90%A8%F0%9D%90%AB-%F0%9D%90%8E%F0%9D%90%A7%F0%9D%90%9B%F0%9D%90%A8%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%9D%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%A0-%F0%9D%9F%90%F0%9D%9F%8E%F0%9D%9F%90%F0%9D%9F%93we-are-thrilled-to-welcome-our-newly-selected-c/1199491572180522/" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">[Official Facebook Feature Post ↗]</a>
+              </li>
+              <li><strong>Outstanding Volunteer, 6th ICEEICT 2024 (MIST)</strong> — Awarded Certificate of Appreciation by Dept. of EECE, MIST &amp; IEEE Bangladesh Section. <button onclick="openLightboxByKey('iceeict')" class="text-xs font-mono role-blue underline">[View Certificate]</button></li>
+            </ul>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 4. PEER-REVIEWED PUBLICATIONS (CONCISE CV LISTING WITH LINK TO FULL VISUAL SHOWCASE) -->
+      <section class="space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl sm:text-2xl section-heading-red uppercase tracking-wide">
+            Peer-Reviewed Publications
+          </h2>
+          <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+            <button onclick="switchSitePage('publications')" class="role-blue hover:underline font-semibold">
+              [Open 2-Column Visual Publication &amp; FEM Explorer Page →]
+            </button>
+          </div>
+        </div>
+        <div class="gsites-divider"></div>
+
+        <div class="space-y-4 text-sm">
+          <div>
+            <h3 class="font-bold text-slate-800 dark:text-slate-200 uppercase text-xs font-mono tracking-wider mb-2">International Journal Articles</h3>
+            <ol id="cvJournalPubsList" class="list-decimal pl-5 space-y-2 text-slate-800 dark:text-slate-200 leading-relaxed">
+              <li>
+                <strong>A. C. Tirtha</strong>, Md. Raisul Islam Ratul, and K. M. Mustafizur Rahman*,
+                <a href="https://doi.org/10.1016/j.rio.2026.101095" target="_blank" rel="noopener noreferrer" class="role-blue hover:underline">"Design and Numerical Analysis of a High-Sensitivity Gold-Coated D-Shaped PCF-Based SPR Sensor for Biomedical Sensing Applications,"</a>
+                <em>Results in Optics</em> (Elsevier), vol. 24, art. 101095, 2026.
+                <span class="inline-block ml-1 px-2 py-0.5 rounded bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 font-mono text-xs">[DOI: 10.1016/j.rio.2026.101095 | Peak WS: 63,000 nm/RIU | FOM: 1422.12 RIU⁻¹]</span>
+              </li>
+            </ol>
+          </div>
+
+          <div class="pt-2">
+            <h3 class="font-bold text-slate-800 dark:text-slate-200 uppercase text-xs font-mono tracking-wider mb-2">IEEE International Conference Proceedings</h3>
+            <ol id="cvConfPubsList" class="list-decimal pl-5 space-y-2.5 text-slate-800 dark:text-slate-200 leading-relaxed">
+              <li>
+                Md. Raisul Ratul, <strong>A. C. Tirtha</strong>, and Md Tawfiq Amin,
+                <a href="https://github.com/IzayaRais/LECTOR-Based-CS-VCO-90nm-CMOS/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="role-blue hover:underline">"Low-Power LECTOR-Based Current-Starved VCO in 90 nm CMOS for Wireless IoT Networks,"</a>
+                in <em>Proc. of the 28th IEEE International Conference on Computer and Information Technology (ICCIT 2025)</em>, Cox's Bazar, Bangladesh, IEEE, Dec. 2025.
+                <span class="font-mono text-xs text-emerald-700 dark:text-emerald-400">[Published &amp; Presented • ~90% Static Power Reduction, 95.47 µW]</span>
+                <button onclick="openLightboxByKey('iccit_2025')" class="ml-1 text-xs font-mono role-blue underline">[View ICCIT 2025 Certificate]</button>
+              </li>
+              <li>
+                Md. Mahidul Haque, Md. Mozahidul Islam, F. Zaman, <strong>A. C. Tirtha</strong>, and Md R. L. Ratul,
+                <a href="https://www.researchgate.net/publication/403952116_From_Schematics_to_Netlists_Deep_Learning_Based_Electrical_Circuit_Analysis" target="_blank" rel="noopener noreferrer" class="role-blue hover:underline">"From Schematics to Netlists: Deep Learning Based Electrical Circuit Analysis,"</a>
+                in <em>Proc. of the 2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence and Networking (QPAIN 2026)</em>, CUET, Chattogram, Bangladesh, IEEE, Apr. 2026.
+                <span class="font-mono text-xs text-emerald-700 dark:text-emerald-400">[Published &amp; Presented • Paper ID: 6692 • YOLOv8/v9 Netlist Automation]</span>
+                <button onclick="openLightboxByKey('qpain_2026')" class="ml-1 text-xs font-mono role-blue underline">[View QPAIN 2026 Certificate]</button>
+              </li>
+              <li>
+                T. B. Ovi, N. Bashree, R. Tanzim, <strong>A. C. Tirtha</strong>, H. Nyeem, and Md A. Wahed,
+                <a href="https://ieeexplore.ieee.org/iel8/11012671/11012919/11013851.pdf" target="_blank" rel="noopener noreferrer" class="role-blue hover:underline">"Depth-PVT: Pyramid Vision Transformer with Channel Attention for Depth Estimation,"</a>
+                in <em>Proc. of the 4th IEEE International Conference on Electrical, Computer and Communication Engineering (ECCE 2025)</em>, CUET, Chattogram, Bangladesh, IEEE, Feb. 2025.
+                <span class="font-mono text-xs text-emerald-700 dark:text-emerald-400">[Published on IEEE Xplore • Paper ID: 972]</span>
+                <button onclick="openLightboxByKey('ecce_2025')" class="ml-1 text-xs font-mono role-blue underline">[View ECCE 2025 Certificate]</button>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. LIST OF PROJECTS -->
+      <section class="space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl sm:text-2xl section-heading-red uppercase tracking-wide">
+            List of Engineering &amp; Research Projects
+          </h2>
+          <span class="text-xs font-mono text-slate-500">Click any project title for full technical case study</span>
+        </div>
+        <div class="gsites-divider"></div>
+
+        <ol id="cvProjectsList" class="list-decimal pl-5 space-y-2.5 text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
+          <li>
+            <button onclick="openProjectModal('proj-clb-90nm')" class="role-blue hover:underline text-left font-semibold">Full-Custom Configurable Logic Block (CLB) in 90 nm CMOS (2024–2025)</button>
+            — Designed and laid out a 3:1 CLB architecture (3-input LUT, 2:1/4:1 MUX, 6T SRAM, D Flip-Flops) in Cadence Virtuoso, passing 100% Design Rule Check (DRC) and Layout Versus Schematic (LVS).
+            <a href="https://github.com/Tirthaxd/Design-Layout-and-Performance-Analysis-of-a-Configurable-Logic-Block-CLB-Using-90nm-Technology" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">[GitHub Repo ↗]</a>
+          </li>
+          <li>
+            <button onclick="openProjectModal('proj-vco-90nm')" class="role-blue hover:underline text-left font-semibold">Low-Power LECTOR-Based Current-Starved VCO in 90 nm CMOS (2024–2025)</button>
+            — Integrated Leakage Control Transistors (LECTOR) into a ring VCO topology, cutting static power dissipation by ~90% (95.47 µW, 3.87–5.53 GHz tuning range; published in IEEE ICCIT 2025).
+            <a href="https://github.com/IzayaRais/LECTOR-Based-CS-VCO-90nm-CMOS/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">[GitHub Repo ↗]</a>
+          </li>
+          <li>
+            <button onclick="openProjectModal('proj-pcf-spr')" class="role-blue hover:underline text-left font-semibold">Gold-Coated D-Shaped PCF Surface Plasmon Resonance (SPR) Biosensor (2025–2026)</button>
+            — Full-vector FEM modeling in COMSOL Multiphysics 6.0 (Wave Optics), achieving 63,000 nm/RIU peak sensitivity for cancer and malaria detection (published in Elsevier <em>Results in Optics</em>).
+          </li>
+          <li>
+            <button onclick="openProjectModal('proj-qw-led')" class="role-blue hover:underline text-left font-semibold">Quantum Well LED Device Simulation Using Silvaco ATLAS</button>
+            — Semiconductor optoelectronic modeling and quantum-well LED characterization using Silvaco ATLAS TCAD.
+            <a href="https://github.com/Tirthaxd/QW_LED_RAISUL_TIRTHA" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">[GitHub Repo ↗]</a>
+          </li>
+          <li>
+            <button onclick="openProjectModal('proj-power-etap')" class="role-blue hover:underline text-left font-semibold">Simulation and Load Flow Study of a 5-Bus Power System Using ETAP and MATLAB</button>
+            — Steady-state load flow analysis, bus voltage regulation, and single-line diagram (SLD) simulation of a 5-bus electrical power network.
+            <a href="https://github.com/Tirthaxd/Simulation-and-Load-Flow-Study-of-a-5-bus-power-system-using-ETAP-and-MATLAB" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">[GitHub Repo ↗]</a>
+          </li>
+          <li>
+            <button onclick="openProjectModal('proj-mux-benchmark')" class="role-blue hover:underline text-left font-semibold">Comparative Performance Benchmarking of 4:1 Multiplexers for ALU Subsystems (2024)</button>
+            — Benchmarked 9 distinct digital logic families (Standard CMOS, PTL, GDI, Transmission Gate) in 90 nm CMOS across power, delay, and Power-Delay Product (PDP).
+          </li>
+          <li>
+            <button onclick="openProjectModal('proj-verilog-fsm')" class="role-blue hover:underline text-left font-semibold">Synchronous Sequence Detector &amp; FSM Synthesis in Verilog HDL (2025)</button>
+            — Modeled and verified Mealy and Moore Finite State Machines (FSMs) using Verilog HDL with behavioral and gate-level testbenches in ModelSim and Icarus Verilog/GTKWave.
+          </li>
+          <li>
+            <button onclick="openProjectModal('proj-dsp-fft')" class="role-blue hover:underline text-left font-semibold">Voice Command Detection System Using FFT &amp; Cross-Correlation in MATLAB (2024)</button>
+            — Developed acoustic speech feature extraction and pattern classification pipelines in MATLAB utilizing Fast Fourier Transforms and spectral cross-correlation.
+            <a href="https://github.com/Tirthaxd/Voice-Command-Detection-System-Using-FFT-and-Cross-Correlation-in-MATLAB" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">[GitHub Repo ↗]</a>
+          </li>
+          <li>
+            <button onclick="openProjectModal('proj-noise-suppression')" class="role-blue hover:underline text-left font-semibold">Noise Suppression in Speech Recordings Using Auto-Correlation in MATLAB</button>
+            — Implemented an auto-correlation DSP algorithm to suppress ambient white noise in real-world cafeteria and construction-site speech recordings.
+            <a href="https://github.com/Tirthaxd/Noise-Suppression-in-Speech-Recordings-Using-Auto-Correlation-in-MATLAB-" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">[GitHub Repo ↗]</a>
+          </li>
+          <li>
+            <button onclick="openProjectModal('proj-tdm-audio')" class="role-blue hover:underline text-left font-semibold">Time-Division Multiplexing (TDM) &amp; Bangla Word Audio Signal Analysis in MATLAB</button>
+            — Simulated real-life signal TDM multiplexing alongside Fourier &amp; correlation classification of spoken Bangla words ("chaar" vs. "tiin").
+            <a href="https://github.com/Tirthaxd/Time-Division-Multiplexing-with-Real-life-signals" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">[TDM Repo ↗]</a>
+            <a href="https://github.com/Tirthaxd/Analyzing-Audio-Signals-of-Distinctive-Words-Using-MATLAB-" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">[Audio Repo ↗]</a>
+          </li>
+          <li>
+            <button onclick="openProjectModal('proj-smartnest')" class="role-blue hover:underline text-left font-semibold">SmartNest: Temperature, Light, and Motion Automation System</button>
+            — Embedded multi-sensor home/environmental automation system integrating temperature, ambient light, and motion detection.
+            <a href="https://github.com/Tirthaxd/SmartNest-Temperature-Light-and-Motion-Automation" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">[GitHub Repo ↗]</a>
+          </li>
+          <li>
+            <button onclick="openProjectModal('proj-embedded-netlist')" class="role-blue hover:underline text-left font-semibold">Deep-Learning Schematic-to-Netlist Digitization &amp; Microcontroller Interfacing (2025–2026)</button>
+            — Automated netlist capture via YOLOv8/YOLOv9 (IEEE QPAIN 2026) alongside Arduino hardware prototyping and LFR robotics systems.
+          </li>
+        </ol>
+      </section>
+
+      <!-- 6. TECHNICAL & DIGITAL COMPETENCES (WITH EVIDENCE TIERS) -->
+      <section id="skills" class="space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl sm:text-2xl section-heading-red uppercase tracking-wide">
+            Technical &amp; Digital Competences
+          </h2>
+          <div class="flex flex-wrap gap-1.5 text-[11px] font-mono">
+            <button onclick="filterSkills('all')" id="skillTier_all" class="px-2 py-0.5 rounded bg-charcoal-900 text-white dark:bg-blue-600">All</button>
+            <button onclick="filterSkills('Research & Project Proven')" id="skillTier_proven" class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-emerald-700 dark:text-emerald-300">Research/Project Proven</button>
+            <button onclick="filterSkills('Industrial Training Exposure')" id="skillTier_training" class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-blue-700 dark:text-blue-300">Industrial Training</button>
+            <button onclick="filterSkills('Working Coursework Knowledge')" id="skillTier_working" class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-amber-700 dark:text-amber-300">Coursework Exposure</button>
+          </div>
+        </div>
+        <div class="gsites-divider"></div>
+
+        <!-- Compact CV Summary Table + Expandable Evidence Cards -->
+        <div class="overflow-x-auto rounded-lg border border-slate-200 dark:border-slate-800">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+              <tr class="bg-slate-50/60 dark:bg-slate-900/50">
+                <th class="py-3 px-4 font-bold role-blue w-56 align-top">Electronic Design Automation (EDA)</th>
+                <td class="py-3 px-4 text-slate-800 dark:text-slate-200">
+                  <strong>Cadence Virtuoso</strong> (Schematic Editor, Layout XL, Spectre, Assura/PVS DRC &amp; LVS), <strong>COMSOL Multiphysics 6.0</strong> (Wave Optics &amp; RF Modules), <strong>Silvaco ATLAS</strong> (TCAD), <strong>PSpice</strong>, <strong>OrCAD</strong>, <strong>Proteus</strong>, <strong>Microwind</strong>, <strong>Dsch2</strong>, <strong>LTspice</strong>, <strong>KiCad</strong> (PCB design), <strong>ETAP</strong>.
+                </td>
+              </tr>
+              <tr>
+                <th class="py-3 px-4 font-bold role-blue align-top">Hardware Description &amp; Embedded</th>
+                <td class="py-3 px-4 text-slate-800 dark:text-slate-200">
+                  <strong>Verilog HDL</strong>, <strong>ModelSim</strong>, <strong>Vivado</strong>, <strong>Icarus Verilog (iverilog) &amp; GTKWave</strong>, <strong>Arduino</strong> microcontroller interfacing, SMT/PCB manufacturing &amp; quality assurance concepts.
+                </td>
+              </tr>
+              <tr class="bg-slate-50/60 dark:bg-slate-900/50">
+                <th class="py-3 px-4 font-bold role-blue align-top">Programming &amp; Numerical Computing</th>
+                <td class="py-3 px-4 text-slate-800 dark:text-slate-200">
+                  <strong>Python</strong> (NumPy, SciPy, Matplotlib, YOLOv8/YOLOv9), <strong>MATLAB</strong> (DSP, FFT, Cross-Correlation, Simulink), <strong>C / C++</strong>.
+                </td>
+              </tr>
+              <tr>
+                <th class="py-3 px-4 font-bold role-blue align-top">Enterprise &amp; Engineering Software</th>
+                <td class="py-3 px-4 text-slate-800 dark:text-slate-200">
+                  <strong>Salesforce (SFDC)</strong>, <strong>ERP Systems</strong>, <strong>AutoCAD</strong>, <strong>PVsyst</strong>, <strong>Microsoft Office Suite</strong>.
+                </td>
+              </tr>
+              <tr class="bg-slate-50/60 dark:bg-slate-900/50">
+                <th class="py-3 px-4 font-bold role-blue align-top">Core Scientific Domains</th>
+                <td class="py-3 px-4 text-slate-800 dark:text-slate-200">
+                  Full-Custom CMOS IC Layout, Physical Verification (DRC/LVS), Finite Element Method (FEM), Plasmonic Optical Biosensing (PCF-SPR), Digital Logic Synthesis.
+                </td>
+              </tr>
+              <tr>
+                <th class="py-3 px-4 font-bold role-blue align-top">Language Proficiency</th>
+                <td class="py-3 px-4 text-slate-800 dark:text-slate-200">
+                  <strong>Fluent in English and Bangla (Bengali).</strong><br/>
+                  • <strong>English (Fluent — Academic &amp; Research Medium):</strong> <strong>IELTS Academic Overall Band Score 7.5 (CEFR Level C1)</strong> — Listening: <strong>8.5</strong>, Reading: <strong>8.5</strong>, Speaking: <strong>6.5</strong>, Writing: <strong>6.0</strong> (Test Date: 07 Nov 2026).
+                  <button onclick="openLightboxByKey('ielts_trf')" class="ml-1 text-xs font-mono role-blue underline font-semibold">[View Official IELTS Certificate ↗]</button><br/>
+                  • <strong>Bangla (Bengali):</strong> Native &amp; Fluent.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Detailed Evidence-Linked Skill Cards Grid -->
+        <div id="skillsMatrixContainer" class="pt-3 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </section>
+
+      <!-- 7. AFFILIATIONS & ORGANIZATIONAL BADGES -->
+      <section class="space-y-4">
+        <h2 class="text-xl sm:text-2xl section-heading-red uppercase tracking-wide">
+          Professional Affiliations &amp; Memberships
+        </h2>
+        <div class="gsites-divider"></div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-1">
+          <div class="p-4 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900 flex flex-col items-center text-center justify-between">
+            <div class="w-12 h-12 rounded-full bg-[#00629B] text-white flex items-center justify-center font-extrabold text-sm tracking-wider shadow">IEEE</div>
+            <div class="mt-3">
+              <div class="text-xs font-bold text-slate-900 dark:text-white">IEEE MIST Student Branch</div>
+              <div class="text-[11px] role-blue font-mono mt-0.5">Treasurer (2025–2026)</div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900 flex flex-col items-center text-center justify-between">
+            <div class="w-12 h-12 rounded-full bg-[#0B132B] text-sky-400 border border-sky-500/40 flex items-center justify-center font-extrabold text-xs tracking-wider shadow">IEEE EDS</div>
+            <div class="mt-3">
+              <div class="text-xs font-bold text-slate-900 dark:text-white">IEEE Electron Devices Society</div>
+              <div class="text-[11px] role-blue font-mono mt-0.5">Founding Chair, MIST SBC</div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900 flex flex-col items-center text-center justify-between">
+            <div class="w-12 h-12 rounded-full bg-[#8B1E1E] text-white flex items-center justify-center font-extrabold text-xs tracking-wider shadow">MRC</div>
+            <div class="mt-3">
+              <div class="text-xs font-bold text-slate-900 dark:text-white">MIST Robotics Club</div>
+              <div class="text-[11px] role-blue font-mono mt-0.5">General Secretary (2025–26)</div>
+              <button onclick="openLightboxByKey('mrc_gs_poster')" class="mt-1 text-[10px] font-mono role-blue underline">View Evidence ↗</button>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900 flex flex-col items-center text-center justify-between">
+            <div class="w-12 h-12 rounded-full bg-slate-800 text-amber-400 flex items-center justify-center font-extrabold text-xs tracking-wider shadow">ULKA</div>
+            <div class="mt-3">
+              <div class="text-xs font-bold text-slate-900 dark:text-white">ULKASEMI &amp; IEEE BDS</div>
+              <div class="text-[11px] role-blue font-mono mt-0.5">Campus &amp; Conf. Ambassador</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. HONORS, AWARDS & CERTIFICATIONS -->
+      <section class="space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xl sm:text-2xl section-heading-red uppercase tracking-wide">
+            Honors, Awards &amp; Certifications
+          </h2>
+          <button onclick="switchSitePage('certificates')" class="text-xs font-mono role-blue hover:underline">
+            [Open Full Certificate Lightbox Gallery →]
+          </button>
+        </div>
+        <div class="gsites-divider"></div>
+
+        <ul class="list-disc pl-5 space-y-2 text-sm text-slate-800 dark:text-slate-200">
+          <li>
+            <strong class="text-slate-900 dark:text-white">MIST Dean's List Award (Oct. 2025):</strong> Faculty of Electrical and Electronic Engineering (EEE / EECE), MIST (for earning <span class="role-blue">CGPA 3.83 / 4.00</span> in academic session 2021–2022).
+            <button onclick="openLightboxByKey('deans_list')" class="ml-1 text-xs font-mono role-blue underline">[View Certificate]</button>
+          </li>
+          <li>
+            <strong class="text-slate-900 dark:text-white">MIST Dean's List Award, Second Time (2025 list):</strong> Faculty of Electrical, Electronic and Communication Engineering (EECE), MIST (<span class="role-blue">CGPA 3.78 / 4.00</span>; certificate dated 02 Nov 2026), making me a <strong class="text-slate-900 dark:text-white">two-time Dean's List awardee</strong>.
+            <button onclick="openLightboxByKey('deans_list_2')" class="ml-1 text-xs font-mono role-blue underline">[View Certificate]</button>
+          </li>
+          <li>
+            <strong class="text-slate-900 dark:text-white">1st Place Winner — Poster Designing Contest:</strong> <em>"Glowing With Ideas: Unleash the Power of Photonics"</em>, organized by IEEE Photonics Society SBC DU, IEEE EDS SBC DU &amp; OPTICA Student Chapter, University of Dhaka ("Team Colonel", MIST).
+            <button onclick="openLightboxByKey('du_photonics')" class="ml-1 text-xs font-mono role-blue underline">[View Certificate]</button>
+          </li>
+          <li>
+            <strong class="text-slate-900 dark:text-white">IEEE International Conference Presentation &amp; Contribution Certificates:</strong> Awarded for presenting research at <strong>28th IEEE ICCIT 2025</strong> <button onclick="openLightboxByKey('iccit_2025')" class="text-xs font-mono role-blue underline">[ICCIT Certificate]</button>, <strong>2026 IEEE 2nd QPAIN</strong> <button onclick="openLightboxByKey('qpain_2026')" class="text-xs font-mono role-blue underline">[QPAIN Certificate]</button>, and <strong>4th IEEE ECCE 2025</strong> <button onclick="openLightboxByKey('ecce_2025')" class="text-xs font-mono role-blue underline">[ECCE Certificate]</button>.
+          </li>
+          <li>
+            <strong class="text-slate-900 dark:text-white">Semiconductor IC Design &amp; Verification Industrial Training Certifications (May 2025):</strong> Awarded by <strong>Ulkasemi Pvt. Limited</strong> <button onclick="openLightboxByKey('ulkasemi_training')" class="text-xs font-mono role-blue underline">[Ulkasemi Certificate]</button> and <strong>Neural Semiconductor Limited</strong> <button onclick="openLightboxByKey('nsl_training')" class="text-xs font-mono role-blue underline">[Neural Semiconductor Certificate]</button>.
+          </li>
+          <li>
+            <strong class="text-slate-900 dark:text-white">Certificate of Appreciation — Organizer ("Empowering the Next Generation of Semiconductor Leaders", Sep. 2025):</strong> Awarded by IEEE MIST Student Branch &amp; Affinity Groups/Chapters.
+            <button onclick="openLightboxByKey('semiconductor_org')" class="ml-1 text-xs font-mono role-blue underline">[View Certificate]</button>
+          </li>
+          <li>
+            <strong class="text-slate-900 dark:text-white">Certificate of Appreciation — IEEE Bangladesh Section Conferences 2025 Ambassador:</strong> Awarded by Prof. Dr. Celia Shahnaz &amp; Prof. Dr. M. I. H. Bhuiyan.
+            <button onclick="openLightboxByKey('ieee_bds_ca')" class="ml-1 text-xs font-mono role-blue underline">[View Certificate]</button>
+          </li>
+          <li>
+            <strong class="text-slate-900 dark:text-white">Certificate of Appreciation (Outstanding Volunteer):</strong> 6th International Conference on Electrical, Electronic and Information &amp; Communication Technology (ICEEICT 2024), MIST.
+            <button onclick="openLightboxByKey('iceeict')" class="ml-1 text-xs font-mono role-blue underline">[View Certificate]</button>
+          </li>
+          <li>
+            <strong class="text-slate-900 dark:text-white">IELTS Academic Certification (CEFR Level C1 — Overall Band 7.5):</strong> British Council / IDP / Cambridge English (Nov. 2026).
+            <button onclick="openLightboxByKey('ielts_trf')" class="ml-1 text-xs font-mono role-blue underline">[View Official IELTS Certificate]</button>
+          </li>
+          <li>
+            <strong class="text-slate-900 dark:text-white">Certificate of Participation — Hands-On Device Simulation Using Silvaco TCAD: A Beginner's Workshop (Aug. 2025):</strong> Organized by IEEE EDS MIST Student Branch Chapter.
+            <button onclick="openLightboxByKey('silvaco_workshop')" class="ml-1 text-xs font-mono role-blue underline">[View Certificate]</button>
+          </li>
+          <li>
+            <strong class="text-slate-900 dark:text-white">Government Board Merit Scholarships:</strong> Higher Secondary Certificate (2021) and Secondary School Certificate (2019).
+          </li>
+        </ul>
+      </section>
+
+      <!-- 9. ACADEMIC REFEREES -->
+      <section class="space-y-4">
+        <h2 class="text-xl sm:text-2xl section-heading-red uppercase tracking-wide">
+          References
+        </h2>
+        <div class="gsites-divider"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-1 text-sm">
+          <div class="p-4 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900 space-y-1">
+            <h3 class="font-bold text-base text-slate-900 dark:text-white">Brig Gen K M Mustafizur Rahman, psc</h3>
+            <p class="role-blue text-xs font-semibold">Head of the Department, Department of EECE</p>
+            <p class="text-slate-600 dark:text-slate-300 text-xs">Military Institute of Science and Technology (MIST), Mirpur Cantonment, Dhaka-1216, Bangladesh</p>
+            <p class="text-xs font-mono pt-1">
+              Email: <a href="mailto:mustafizbcc@eece.mist.ac.bd" class="role-blue hover:underline">mustafizbcc@eece.mist.ac.bd</a><br/>
+              Phone: +880-1769005794
+            </p>
+            <div class="pt-1 flex flex-wrap gap-3">
+              <button onclick="openLightboxByKey('lor_mist')" class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 underline">View HOD LoR (IEEE Leadership) ↗</button>
+              <button onclick="openLightboxByKey('robolution_lor')" class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 underline">View HOD LoR (ROBOLUTION 2025) ↗</button>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900 space-y-1">
+            <h3 class="font-bold text-base text-slate-900 dark:text-white">Lt Col Md Tawfiq Amin, PhD, EME</h3>
+            <p class="role-blue text-xs font-semibold">Associate Professor, Department of EECE</p>
+            <p class="text-slate-600 dark:text-slate-300 text-xs">Military Institute of Science and Technology (MIST), Mirpur Cantonment, Dhaka-1216, Bangladesh</p>
+            <p class="text-xs font-mono pt-1">
+              Email: <a href="mailto:tawfiqamin@eece.mist.ac.bd" class="role-blue hover:underline">tawfiqamin@eece.mist.ac.bd</a><br/>
+              Phone: +880-1769009256
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ===================================================================
+         PAGE 3: PUBLICATION AND PROJECTS PAGE
+         =================================================================== -->
+    <div id="pageView_publications" class="page-view hidden space-y-12">
+
+      <!-- Research Interests Block -->
+      <section id="research" class="space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <h2 class="text-2xl section-heading-red uppercase tracking-wide">
+            Research Interests
+          </h2>
+        </div>
+        <div class="gsites-divider"></div>
+
+        <ul class="list-disc pl-5 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2 text-sm text-slate-800 dark:text-slate-200">
+          <li><strong>Photonic Crystal Fiber (PCF) &amp; Plasmonic Biosensors</strong> (Surface Plasmon Resonance, Cancer &amp; Malaria Diagnostics)</li>
+          <li><strong>Full-Custom CMOS VLSI Design</strong> (90 nm Layout, Leakage Control LECTOR, Ring VCOs, FPGA CLBs)</li>
+          <li><strong>Computational Electromagnetics</strong> (Full-Vector Finite Element Method, Sellmeier &amp; Drude-Lorentz Modeling)</li>
+          <li><strong>Deep Learning for EDA &amp; Computer Vision</strong> (Automated Schematic-to-Netlist Capture, Vision Transformers)</li>
+        </ul>
+      </section>
+
+      <!-- RESEARCH ARTICLES — 2-COLUMN LAYOUT -->
+      <section id="pubArticlesSection" class="space-y-8">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-2xl section-heading-red uppercase tracking-wide">
+            Research Articles (Journal &amp; Conference Proceedings)
+          </h2>
+        </div>
+        <div class="gsites-divider"></div>
+
+        <!-- Article 1: First-Author Elsevier Results in Optics Journal Paper (2-Column) -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 pb-8 border-b border-slate-200 dark:border-slate-800 items-start">
+          <!-- Left Column: Citation, Summary, Blue Metrics & Technical Contributions (7 cols) -->
+          <div class="lg:col-span-7 space-y-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded text-xs font-mono font-bold bg-red-100 text-[#8B1E1E] dark:bg-red-950/60 dark:text-red-300">
+                First-Author Journal Article
+              </span>
+              <span id="journalStatusBadge" class="px-2.5 py-0.5 rounded text-xs font-mono font-semibold bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300">
+                ✓ Published Open Access (Vol. 24, Art. 101095)
+              </span>
+            </div>
+
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-snug">
+              <a href="https://doi.org/10.1016/j.rio.2026.101095" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 transition-colors">
+                Design and numerical analysis of a high-sensitivity gold-coated D-shaped PCF-based SPR sensor for biomedical sensing applications
+              </a>
+            </h3>
+
+            <p id="journalTimelineText" class="text-sm role-blue font-semibold">
+              Results in Optics (Elsevier, ScienceDirect) • Vol. 24, Art. 101095, 2026 • DOI: 10.1016/j.rio.2026.101095
+            </p>
+
+            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-mono">
+              <strong>Authors:</strong> <span class="underline font-bold text-slate-900 dark:text-white">Anindya Chanda Tirtha</span>, Md Raisul Islam Ratul, K.M. Mustafizur Rahman* (Supervisor &amp; Head of Dept., EECE, MIST)
+            </p>
+
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <strong>Summary &amp; Methodology:</strong> Numerically designed and analyzed a D-shaped photonic crystal fiber (PCF) surface plasmon resonance (SPR) biosensor using the full-vector Finite Element Method (FEM) in COMSOL Multiphysics 6.0 (47,760 triangular elements, 1.12 μm PML). The structure employs a 23-hole symmetric lattice (<span class="font-mono">Λ = 2.8 μm, d₂ = 0.9 μm</span>) with a selectively reduced top-center air hole (<span class="font-mono">d₁ = 0.45 μm = 0.5d₂</span>) beneath a side-polished flat sensing surface (<span class="font-mono">h = 3.205 μm</span>) coated with a single external gold film (<span class="font-mono">t_Au = 45 nm</span>), eliminating internal microfluidic analyte infiltration.
+            </p>
+
+            <ul class="list-disc pl-5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 space-y-1">
+              <li><strong>Ultra-High Sensitivity:</strong> Achieves <span class="role-blue">63,000 nm/RIU maximum wavelength sensitivity (WS)</span> and <span class="role-blue">14,000 nm/RIU average WS</span> over RI 1.35–1.41.</li>
+              <li><strong>Resolution &amp; Sharpness:</strong> Exhibits <span class="role-blue">989.28 RIU⁻¹ amplitude sensitivity (AS)</span>, <span class="role-blue">1.59 × 10⁻⁶ RIU minimum resolution</span>, and a Figure of Merit (FOM) of <span class="role-blue">1422.12 RIU⁻¹</span>.</li>
+              <li><strong>Biomedical Diagnostics:</strong> Discriminates <strong>6 human cancer cell lines</strong> (Jurkat, PC12, HeLa, Basal, MDA-MB-231, MCF-7) with <strong>70–110 nm resonance shifts</strong> and <strong>3 malaria RBC stages</strong> (Ring, Trophozoite, Schizont) with <strong>60–170 nm shifts</strong> (WS up to 8571.43 nm/RIU).</li>
+            </ul>
+
+            <div class="pt-2 flex flex-wrap gap-2">
+              <a href="https://doi.org/10.1016/j.rio.2026.101095" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-blue-600 hover:bg-blue-500 text-white text-xs font-mono font-semibold">
+                ScienceDirect / DOI Link ↗
+              </a>
+              <button onclick="copyBibtex('tirtha2026pcf')" class="px-3 py-1.5 rounded border border-slate-300 dark:border-slate-700 text-xs font-mono hover:border-blue-500">
+                Copy BibTeX
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Extracted Technical Figures & Interactive Figure Switcher (5 cols) -->
+          <div class="lg:col-span-5 bg-slate-50 dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono font-bold text-[#8B1E1E] dark:text-red-400 uppercase">Paper Figures (Click to Zoom)</span>
+              <div class="flex flex-wrap gap-1 text-[10px] font-mono">
+                <button onclick="selectPaperFigure(0)" id="figTab0" class="px-2 py-0.5 rounded bg-charcoal-900 text-white dark:bg-blue-600">Fig 1</button>
+                <button onclick="selectPaperFigure(1)" id="figTab1" class="px-2 py-0.5 rounded bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Fig 2</button>
+                <button onclick="selectPaperFigure(2)" id="figTab2" class="px-2 py-0.5 rounded bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Fig 7</button>
+                <button onclick="selectPaperFigure(3)" id="figTab3" class="px-2 py-0.5 rounded bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Fig 9</button>
+                <button onclick="selectPaperFigure(4)" id="figTab4" class="px-2 py-0.5 rounded bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Fig 12</button>
+              </div>
+            </div>
+
+            <div class="rounded-lg overflow-hidden bg-white border border-slate-200 dark:border-slate-700 cursor-pointer" onclick="openActivePaperFigureLightbox()">
+              <img id="activePaperFigImg" src="fig1.webp" alt="PCF-SPR Sensor Figure" class="w-full h-60 object-contain p-2 hover:scale-[1.02] transition-transform" />
+            </div>
+
+            <p id="activePaperFigCaption" class="text-[11px] font-mono text-slate-600 dark:text-slate-400 leading-relaxed">
+              Fig. 1. Sequential design approach and final D-shaped PCF–SPR sensor geometry (Λ = 2.8 μm, d₂ = 0.9 μm, d₁ = 0.45 μm, t_Au = 45 nm).
+            </p>
+          </div>
+        </article>
+
+        <!-- INTERACTIVE FEM SIMULATION & CALIBRATION LAB (Supporting Article 1) -->
+        <div class="bg-slate-50 dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <h4 class="text-base font-bold section-heading-red">Interactive PCF-SPR Sensor Data &amp; Calibration Explorer</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-400">Switch between Tables 1, 3, and 5 from the paper or test the polynomial calibration fit</p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 text-xs font-mono">
+              <button onclick="switchResearchDataset('ri')" id="dsBtn_ri" class="px-3 py-1.5 rounded bg-charcoal-900 text-white dark:bg-blue-600 font-medium">Table 1: RI Sweep</button>
+              <button onclick="switchResearchDataset('cancer')" id="dsBtn_cancer" class="px-3 py-1.5 rounded bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Table 3: Cancer Cells</button>
+              <button onclick="switchResearchDataset('malaria')" id="dsBtn_malaria" class="px-3 py-1.5 rounded bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Table 5: Malaria Phases</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <div class="lg:col-span-7 bg-white dark:bg-slate-950 p-4 rounded-lg border border-slate-200 dark:border-slate-800">
+              <div id="researchChartTitle" class="text-xs font-mono font-semibold text-slate-700 dark:text-slate-300 mb-2">Table 1: Sensor Performance Across Analyte RI (1.35–1.41)</div>
+              <div class="relative h-64 w-full">
+                <canvas id="researchChartCanvas"></canvas>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-3">
+              <div class="p-3.5 rounded-lg bg-charcoal-900 text-white space-y-2 text-xs">
+                <div class="flex justify-between font-mono text-[11px] text-sky-300">
+                  <span>Polynomial Fit Calibration (Fig. 8)</span>
+                  <span>R² = 0.97279</span>
+                </div>
+                <div class="flex justify-between font-mono">
+                  <span>Analyte RI (n_a):</span>
+                  <span id="simRiValue" class="font-bold text-sky-300">1.385 RIU</span>
+                </div>
+                <input type="range" id="simRiSlider" min="1.350" max="1.405" step="0.001" value="1.385" oninput="updateCalibrationSim(this.value)" class="w-full accent-sky-400 cursor-pointer" />
+                <div class="grid grid-cols-2 gap-2 pt-1 font-mono">
+                  <div class="p-2 rounded bg-white/10">
+                    <span class="text-[10px] text-slate-300 block">Predicted λ_res</span>
+                    <span id="simLambdaOut" class="text-sm font-bold text-white">759.8 nm</span>
+                  </div>
+                  <div class="p-2 rounded bg-white/10">
+                    <span class="text-[10px] text-slate-300 block">Closest Bio State</span>
+                    <span id="simBioMatch" class="text-[11px] font-semibold text-amber-300">Normal Breast (MDA-MB-231)</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="overflow-x-auto rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 max-h-48">
+                <table class="w-full text-left border-collapse text-[11px] font-mono">
+                  <thead id="researchTableHead" class="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 sticky top-0"></thead>
+                  <tbody id="researchTableBody" class="divide-y divide-slate-200 dark:divide-slate-800"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Article 2: IEEE ICCIT 2025 VCO Paper (2-Column) -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 pb-8 border-b border-slate-200 dark:border-slate-800 items-start">
+          <div class="lg:col-span-7 space-y-2.5">
+            <span class="px-2.5 py-0.5 rounded text-xs font-mono font-semibold bg-emerald-50 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
+              ✓ Published &amp; Presented IEEE Conference Paper
+            </span>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+              <a href="https://github.com/IzayaRais/LECTOR-Based-CS-VCO-90nm-CMOS/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600">
+                Low-Power LECTOR-Based Current-Starved VCO in 90 nm CMOS for Wireless IoT Networks
+              </a>
+            </h3>
+            <p class="text-sm role-blue font-semibold">
+              Proc. of the 28th IEEE International Conference on Computer and Information Technology (ICCIT 2025), Cox's Bazar, Bangladesh, Dec. 2025
+            </p>
+            <p class="text-xs sm:text-sm font-mono text-slate-700 dark:text-slate-300">
+              <strong>Authors:</strong> Md. Raisul Islam Ratul, <span class="underline font-bold text-slate-900 dark:text-white">A. C. Tirtha</span>, and Md Tawfiq Amin
+            </p>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Presents a full-custom 90 nm CMOS current-starved voltage-controlled oscillator (CS-VCO) integrating self-controlled Leakage Control Transistors (LECTOR). Reduces static power dissipation by <strong>~90%</strong> with a total power consumption of only <strong>95.47 µW</strong> across a <strong>3.87–5.53 GHz</strong> tuning range and a Figure of Merit of <strong>−145.5 dBc/Hz</strong> (DRC &amp; LVS clean).
+            </p>
+            <div class="pt-1 flex gap-2">
+              <a href="https://github.com/IzayaRais/LECTOR-Based-CS-VCO-90nm-CMOS/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="text-xs font-mono role-blue underline">Project &amp; Paper Link ↗</a>
+              <button onclick="copyBibtex('ratul2025vco')" class="text-xs font-mono text-slate-500 hover:underline">Copy BibTeX</button>
+              <button onclick="openLightboxByKey('iccit_2025')" class="text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">View ICCIT 2025 Certificate ↗</button>
+            </div>
+          </div>
+
+          <!-- Right Column: Technical Architecture Block Diagram -->
+          <div class="lg:col-span-5 bg-slate-50 dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4">
+            <div class="text-xs font-mono font-bold text-[#8B1E1E] dark:text-red-400 uppercase mb-2">90 nm CMOS LECTOR CS-VCO Architecture &amp; Metrics</div>
+            <div class="p-3 rounded bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 font-mono text-xs space-y-2">
+              <div class="flex items-center justify-between text-[11px] bg-slate-100 dark:bg-slate-900 p-2 rounded">
+                <span>Current Mirror Bias</span>
+                <span>→</span>
+                <span class="text-blue-600 dark:text-blue-400 font-bold">N-Stage CS Delay Cell + LECTOR</span>
+                <span>→</span>
+                <span>3.87–5.53 GHz Out</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2 text-center pt-1">
+                <div class="p-2 rounded bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800">
+                  <div class="text-[10px] text-slate-500">STATIC LEAKAGE</div>
+                  <div class="font-bold text-emerald-700 dark:text-emerald-300">−90% Reduction</div>
+                </div>
+                <div class="p-2 rounded bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800">
+                  <div class="text-[10px] text-slate-500">TOTAL POWER</div>
+                  <div class="font-bold role-blue">95.47 µW</div>
+                </div>
+                <div class="p-2 rounded bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                  <div class="text-[10px] text-slate-500">TUNING RANGE</div>
+                  <div class="font-bold">3.87–5.53 GHz</div>
+                </div>
+                <div class="p-2 rounded bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                  <div class="text-[10px] text-slate-500">FIGURE OF MERIT</div>
+                  <div class="font-bold">−145.5 dBc/Hz</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 3: IEEE QPAIN 2026 Paper (2-Column) -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 pb-8 border-b border-slate-200 dark:border-slate-800 items-start">
+          <div class="lg:col-span-7 space-y-2.5">
+            <span class="px-2.5 py-0.5 rounded text-xs font-mono font-semibold bg-emerald-50 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
+              ✓ Published IEEE Conference Paper
+            </span>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+              <a href="https://www.researchgate.net/publication/403952116_From_Schematics_to_Netlists_Deep_Learning_Based_Electrical_Circuit_Analysis" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600">
+                From Schematics to Netlists: Deep Learning Based Electrical Circuit Analysis
+              </a>
+            </h3>
+            <p class="text-sm role-blue font-semibold">
+              Proc. of the 2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence and Networking (QPAIN 2026), CUET, Chattogram, Bangladesh, Apr. 2026
+            </p>
+            <p class="text-xs sm:text-sm font-mono text-slate-700 dark:text-slate-300">
+              <strong>Authors:</strong> Md. Mahidul Haque, Md. Mozahidul Islam, F. Zaman, <span class="underline font-bold text-slate-900 dark:text-white">A. C. Tirtha</span>, and Md R. L. Ratul
+            </p>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Proposes an automated deep-learning pipeline utilizing <strong>YOLOv8 and YOLOv9</strong> to convert hand-drawn or scanned electrical schematics into machine-readable SPICE netlists. YOLOv9 achieves <strong>0.961 precision</strong> on Current Sources and <strong>0.904 mAP</strong> on DC Sources, while YOLOv8 reaches <strong>0.970 mAP</strong> on Diode recognition.
+            </p>
+            <div class="pt-1 flex gap-2">
+              <a href="https://www.researchgate.net/publication/403952116_From_Schematics_to_Netlists_Deep_Learning_Based_Electrical_Circuit_Analysis" target="_blank" rel="noopener noreferrer" class="text-xs font-mono role-blue underline">ResearchGate / Paper Record ↗</a>
+              <button onclick="copyBibtex('haque2026netlist')" class="text-xs font-mono text-slate-500 hover:underline">Copy BibTeX</button>
+              <button onclick="openLightboxByKey('qpain_2026')" class="text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">View QPAIN 2026 Certificate ↗</button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-slate-50 dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4">
+            <div class="text-xs font-mono font-bold text-[#8B1E1E] dark:text-red-400 uppercase mb-2">Schematic-to-Netlist Pipeline</div>
+            <div class="p-3 rounded bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 font-mono text-xs space-y-2">
+              <div class="text-[11px] bg-slate-100 dark:bg-slate-900 p-2 rounded text-center">
+                Hand-Drawn / Digital Schematic → <strong>YOLOv8 / YOLOv9 Detection</strong> → Node Connectivity &amp; OCR → <strong>SPICE Netlist</strong>
+              </div>
+              <div class="grid grid-cols-2 gap-2 text-center">
+                <div class="p-2 rounded bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800">
+                  <div class="text-[10px] text-slate-500">YOLOv9 PRECISION</div>
+                  <div class="font-bold role-blue">0.961 (Current Src)</div>
+                </div>
+                <div class="p-2 rounded bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800">
+                  <div class="text-[10px] text-slate-500">YOLOv8 DIODE mAP</div>
+                  <div class="font-bold text-emerald-700 dark:text-emerald-300">0.970 mAP</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 4: IEEE ECCE 2025 Depth-PVT Paper (2-Column) -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 space-y-2.5">
+            <span class="px-2.5 py-0.5 rounded text-xs font-mono font-semibold bg-emerald-50 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
+              ✓ Published IEEE Xplore Conference Paper
+            </span>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+              <a href="https://ieeexplore.ieee.org/iel8/11012671/11012919/11013851.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600">
+                Depth-PVT: Pyramid Vision Transformer with Channel Attention for Depth Estimation
+              </a>
+            </h3>
+            <p class="text-sm role-blue font-semibold">
+              Proc. of the 4th IEEE International Conference on Electrical, Computer and Communication Engineering (ECCE 2025), CUET, Chattogram, Bangladesh, 13–15 Feb. 2025
+            </p>
+            <p class="text-xs sm:text-sm font-mono text-slate-700 dark:text-slate-300">
+              <strong>Authors:</strong> T. B. Ovi, N. Bashree, R. Tanzim, <span class="underline font-bold text-slate-900 dark:text-white">A. C. Tirtha</span>, H. Nyeem, and Md A. Wahed
+            </p>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Combines Pyramid Vision Transformer (PVT) hierarchical multi-scale encoders with channel-wise attention mechanisms to learn robust spatial representations and preserve sharp object boundary gradients in monocular depth estimation for autonomous navigation.
+            </p>
+            <div class="pt-1 flex gap-2">
+              <a href="https://ieeexplore.ieee.org/iel8/11012671/11012919/11013851.pdf" target="_blank" rel="noopener noreferrer" class="text-xs font-mono role-blue underline">IEEE Xplore PDF ↗</a>
+              <button onclick="copyBibtex('ovi2025depthpvt')" class="text-xs font-mono text-slate-500 hover:underline">Copy BibTeX</button>
+              <button onclick="openLightboxByKey('ecce_2025')" class="text-xs font-mono text-[#8B1E1E] dark:text-red-400 underline">View ECCE 2025 Certificate ↗</button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-slate-50 dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4">
+            <div class="text-xs font-mono font-bold text-[#8B1E1E] dark:text-red-400 uppercase mb-2">Depth-PVT Multi-Scale Architecture</div>
+            <div class="p-3 rounded bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 font-mono text-xs space-y-2 text-center">
+              <div class="p-2 rounded bg-slate-100 dark:bg-slate-900">RGB Input → <strong>PVT Multi-Scale Encoder</strong></div>
+              <div class="text-blue-600 dark:text-blue-400 font-bold">↓ Channel-Wise Attention Prioritization ↓</div>
+              <div class="p-2 rounded bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 font-semibold">High-Fidelity Boundary-Preserving Depth Map</div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- EXPANDABLE PROJECT CASE STUDIES GRID -->
+      <section id="projects" class="space-y-6 pt-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 class="text-2xl section-heading-red uppercase tracking-wide">
+              Engineering Projects &amp; Case Studies
+            </h2>
+            <p class="text-xs text-slate-500 mt-0.5">Filter by domain or click any project card to open its full technical case study</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs font-mono">
+            <button onclick="filterProjects('all')" id="projTab_all" class="px-3 py-1.5 rounded bg-charcoal-900 text-white dark:bg-blue-600">All (12)</button>
+            <button onclick="filterProjects('vlsi')" id="projTab_vlsi" class="px-3 py-1.5 rounded bg-slate-100 dark:bg-slate-800">VLSI (4)</button>
+            <button onclick="filterProjects('photonics')" id="projTab_photonics" class="px-3 py-1.5 rounded bg-slate-100 dark:bg-slate-800">Photonics &amp; TCAD (2)</button>
+            <button onclick="filterProjects('power')" id="projTab_power" class="px-3 py-1.5 rounded bg-slate-100 dark:bg-slate-800">Power (1)</button>
+            <button onclick="filterProjects('embedded')" id="projTab_embedded" class="px-3 py-1.5 rounded bg-slate-100 dark:bg-slate-800">Embedded, DSP &amp; AI (5)</button>
+          </div>
+        </div>
+        <div class="gsites-divider"></div>
+
+        <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </section>
+
+    </div>
+
+    <!-- ===================================================================
+         PAGE 4: CERTIFICATES, LEADERSHIP & VISUAL ARCHIVE PAGE
+         =================================================================== -->
+    <div id="pageView_certificates" class="page-view hidden space-y-10">
+
+      <section id="achievements" class="space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-2xl section-heading-red uppercase tracking-wide">
+              Verified Certificates, Credentials &amp; Visual Gallery
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
+              Click any certificate or document below to inspect the high-resolution image in the lightbox viewer.
+            </p>
+          </div>
+          <button onclick="openDocumentCenter('cv')" class="px-3.5 py-2 rounded bg-charcoal-900 dark:bg-blue-600 text-white text-xs font-mono font-semibold">
+            Open 3-Page CV Reader
+          </button>
+        </div>
+        <div class="gsites-divider"></div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pt-2">
+          <!-- Silvaco TCAD Workshop Certificate -->
+          <div onclick="openLightboxByKey('silvaco_workshop')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="silvaco_workshop.webp" alt="Silvaco TCAD Workshop Certificate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="p-3.5">
+              <div class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 font-semibold">IEEE EDS MIST • Aug 2025</div>
+              <div class="text-xs font-bold mt-1 line-clamp-2">Silvaco TCAD Device Simulation Workshop Certificate</div>
+            </div>
+          </div>
+
+          <!-- IEEE MIST SB Treasurer Poster -->
+          <div onclick="openLightboxByKey('ieee_treasurer_poster')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="ieee_treasurer_poster.webp" alt="IEEE MIST SB Treasurer ExComm 2025 Poster" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="p-3.5">
+              <div class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 font-semibold">IEEE MIST SB • ExComm 2025</div>
+              <div class="text-xs font-bold mt-1 line-clamp-2">Treasurer — IEEE MIST Student Branch</div>
+            </div>
+          </div>
+
+          <!-- MIST Robotics Club General Secretary Poster -->
+          <div onclick="openLightboxByKey('mrc_gs_poster')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="mrc_gs_poster.webp" alt="MIST Robotics Club General Secretary Poster" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="p-3.5">
+              <div class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 font-semibold">MIST Robotics Club • 2025</div>
+              <div class="text-xs font-bold mt-1 line-clamp-2">General Secretary (Spring) — Presidential Panel</div>
+            </div>
+          </div>
+          <!-- Ulkasemi Campus Ambassador Group Photo + Official FB Link -->
+          <div class="rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all flex flex-col justify-between">
+            <div onclick="openLightboxByKey('ulkasemi_ambassador')" class="cursor-pointer group">
+              <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+                <img src="ulkasemi_ambassador.webp" alt="Ulkasemi Campus Ambassador Onboarding 2025" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+              </div>
+              <div class="p-3.5 pb-2">
+                <div class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 font-semibold">Ulkasemi Pvt. Ltd. • 2025</div>
+                <div class="text-xs font-bold mt-1 line-clamp-2">Campus Ambassador Onboarding (Official Feature)</div>
+              </div>
+            </div>
+            <div class="px-3.5 pb-3">
+              <a href="https://www.facebook.com/ulkasemipvtlimited/posts/%F0%9D%90%82%F0%9D%90%9A%F0%9D%90%A6%F0%9D%90%A9%F0%9D%90%AE%F0%9D%90%AC-%F0%9D%90%80%F0%9D%90%A6%F0%9D%90%9B%F0%9D%90%9A%F0%9D%90%AC%F0%9D%90%AC%F0%9D%90%9A%F0%9D%90%9D%F0%9D%90%A8%F0%9D%90%AB-%F0%9D%90%8E%F0%9D%90%A7%F0%9D%90%9B%F0%9D%90%A8%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%9D%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%A0-%F0%9D%9F%90%F0%9D%9F%8E%F0%9D%9F%90%F0%9D%9F%93we-are-thrilled-to-welcome-our-newly-selected-c/1199491572180522/" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono role-blue hover:underline">View Official Facebook Post ↗</a>
+            </div>
+          </div>
+
+          <!-- Ulkasemi 5-Day Industrial Training -->
+          <div onclick="openLightboxByKey('ulkasemi_training')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="ulkasemi_training.webp" alt="Ulkasemi Industrial Training Certificate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="p-3.5">
+              <div class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 font-semibold">Ulkasemi Pvt. Ltd. • May 2025</div>
+              <div class="text-xs font-bold mt-1 line-clamp-2">5-Day IC Design &amp; Physical Design Industrial Training</div>
+            </div>
+          </div>
+
+          <!-- Semiconductor Leaders Organizer Certificate -->
+          <div onclick="openLightboxByKey('semiconductor_org')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="semiconductor_org.webp" alt="Semiconductor Leaders Organizer Certificate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="p-3.5">
+              <div class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 font-semibold">IEEE MIST SB • Sep 2025</div>
+              <div class="text-xs font-bold mt-1 line-clamp-2">Organizer: Empowering Next-Gen Semiconductor Leaders</div>
+            </div>
+          </div>
+
+          <!-- ROBOLUTION 2025 Letter of Recommendation -->
+          <div onclick="openLightboxByKey('robolution_lor')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="robolution_lor.webp" alt="ROBOLUTION 2025 Letter of Recommendation" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="p-3.5">
+              <div class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 font-semibold">EECE Head, MIST • Nov 2025</div>
+              <div class="text-xs font-bold mt-1 line-clamp-2">Letter of Recommendation — ROBOLUTION 2025 Organizer</div>
+            </div>
+          </div>
+          <!-- Conference Cert: ICCIT 2025 -->
+          <div onclick="openLightboxByKey('iccit_2025')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="iccit_2025.webp" alt="IEEE ICCIT 2025 Certificate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="p-3.5">
+              <div class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 font-semibold">IEEE ICCIT 2025 • Dec 2025</div>
+              <div class="text-xs font-bold mt-1 line-clamp-2">Low-Power LECTOR-Based Current-Starved VCO in 90 nm CMOS</div>
+            </div>
+          </div>
+
+          <!-- Conference Cert: QPAIN 2026 -->
+          <div onclick="openLightboxByKey('qpain_2026')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="qpain_2026.webp" alt="IEEE QPAIN 2026 Certificate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="p-3.5">
+              <div class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 font-semibold">IEEE QPAIN 2026 • Apr 2026</div>
+              <div class="text-xs font-bold mt-1 line-clamp-2">From Schematics to Netlists: Deep Learning Circuit Analysis</div>
+            </div>
+          </div>
+
+          <!-- Conference Cert: ECCE 2025 -->
+          <div onclick="openLightboxByKey('ecce_2025')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="ecce_2025.webp" alt="IEEE ECCE 2025 Certificate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="p-3.5">
+              <div class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 font-semibold">IEEE ECCE 2025 • Feb 2025</div>
+              <div class="text-xs font-bold mt-1 line-clamp-2">Depth-PVT: Pyramid Vision Transformer with Channel Attention</div>
+            </div>
+          </div>
+
+          <!-- Official IELTS Test Report Form Certificate -->
+          <div onclick="openLightboxByKey('ielts_trf')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="ielts_trf.webp" alt="Official IELTS Academic TRF Certificate" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="p-3.5">
+              <div class="text-[11px] font-mono text-[#8B1E1E] dark:text-red-400 font-semibold">IELTS Academic (CEFR C1) • Nov 2026</div>
+              <div class="text-xs font-bold mt-1 line-clamp-2">Official Test Report Form — Overall Band 7.5 (L: 8.5, R: 8.5, S: 6.5, W: 6.0)</div>
+            </div>
+          </div>
+          <!-- Card 1 -->
+          <div onclick="openLightboxByKey('du_photonics')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="du_photonics.webp" alt="DU Photonics 1st Place" class="w-full h-full object-cover group-hover:scale-105 transition-transform" />
+            </div>
+            <div class="p-3.5">
+              <span class="text-[10px] font-mono role-blue uppercase">1st Place Winner</span>
+              <h3 class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">IEEE Photonics Poster Contest (University of Dhaka)</h3>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div onclick="openLightboxByKey('deans_list')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="deans_list.webp" alt="MIST Dean's List 2024" class="w-full h-full object-cover group-hover:scale-105 transition-transform" />
+            </div>
+            <div class="p-3.5">
+              <span class="text-[10px] font-mono role-blue uppercase">Academic Honors</span>
+              <h3 class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">MIST Dean's List Certificate — 1st Award (CGPA 3.83/4.00)</h3>
+            </div>
+          </div>
+
+          <!-- Card 2b: second Dean's List -->
+          <div onclick="openLightboxByKey('deans_list_2')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="deans_list_2.webp" alt="MIST Dean's List 2025 certificate, CGPA 3.78" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform" />
+            </div>
+            <div class="p-3.5">
+              <span class="text-[10px] font-mono role-blue uppercase">Academic Honors &bull; 2nd Time</span>
+              <h3 class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">MIST Dean's List 2025 Certificate — 2nd Award (CGPA 3.78/4.00)</h3>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div onclick="openLightboxByKey('bsc_cert')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="bsc_cert.webp" alt="BSc Certificate" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform" />
+            </div>
+            <div class="p-3.5">
+              <span class="text-[10px] font-mono role-blue uppercase">Degree Diploma</span>
+              <h3 class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">B.Sc. Provisional Certificate (CGPA 3.78/4.00)</h3>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div onclick="openLightboxByKey('ieee_bds_ca')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="ieee_bds_ca.webp" alt="IEEE BDS Ambassador" class="w-full h-full object-cover group-hover:scale-105 transition-transform" />
+            </div>
+            <div class="p-3.5">
+              <span class="text-[10px] font-mono role-blue uppercase">Conference Ambassador</span>
+              <h3 class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">IEEE Bangladesh Section Conferences 2025</h3>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div onclick="openLightboxByKey('iceeict')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="iceeict.webp" alt="ICEEICT 2024" class="w-full h-full object-cover group-hover:scale-105 transition-transform" />
+            </div>
+            <div class="p-3.5">
+              <span class="text-[10px] font-mono role-blue uppercase">Volunteer Recognition</span>
+              <h3 class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">Outstanding Volunteer — 6th ICEEICT 2024</h3>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div onclick="openLightboxByKey('nsl_training')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="nsl_training.webp" alt="Neural Semiconductor Certificate" class="w-full h-full object-cover group-hover:scale-105 transition-transform" />
+            </div>
+            <div class="p-3.5">
+              <span class="text-[10px] font-mono role-blue uppercase">VLSI Industry Training</span>
+              <h3 class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">Neural Semiconductor Attachment (May 2025)</h3>
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div onclick="openLightboxByKey('eds_chair')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="eds_chair.webp" alt="IEEE EDS Chair Poster" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform" />
+            </div>
+            <div class="p-3.5">
+              <span class="text-[10px] font-mono role-blue uppercase">Executive Appointment</span>
+              <h3 class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">Founding Member &amp; Chair — IEEE EDS MIST SBC</h3>
+            </div>
+          </div>
+
+          <!-- Card 8 -->
+          <div onclick="openLightboxByKey('lor_mist')" class="cursor-pointer group rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-slate-900 hover:border-blue-500 transition-all">
+            <div class="h-40 overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img src="lor_mist.webp" alt="Letter of Recommendation" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform" />
+            </div>
+            <div class="p-3.5">
+              <span class="text-[10px] font-mono role-blue uppercase">HOD Commendation</span>
+              <h3 class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">Letter of Recommendation — Head of EECE, MIST</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Inline 3-Page CV Previewer -->
+      <section id="documents" class="space-y-4 pt-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl sm:text-2xl section-heading-red uppercase tracking-wide">
+            3-Page Curriculum Vitae Preview
+          </h2>
+          <div class="flex items-center gap-1.5 text-xs font-mono">
+            <button onclick="setInlineCvPage(1)" id="cvPgBtn1" class="px-3 py-1 rounded bg-charcoal-900 text-white dark:bg-blue-600">Page 1</button>
+            <button onclick="setInlineCvPage(2)" id="cvPgBtn2" class="px-3 py-1 rounded bg-slate-100 dark:bg-slate-800">Page 2</button>
+            <button onclick="setInlineCvPage(3)" id="cvPgBtn3" class="px-3 py-1 rounded bg-slate-100 dark:bg-slate-800">Page 3</button>
+          </div>
+        </div>
+        <div class="gsites-divider"></div>
+
+        <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 p-4 flex justify-center cursor-pointer" onclick="openDocumentCenter('cv')">
+          <img id="inlineCvPageImg" src="cv1.webp" alt="Academic CV Page" class="max-h-[560px] w-auto object-contain rounded shadow" />
+        </div>
+      </section>
+
+      <!-- Filterable Leadership Details -->
+      <section class="space-y-4 pt-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl sm:text-2xl section-heading-red uppercase tracking-wide">
+            Leadership &amp; Extracurricular Responsibilities
+          </h2>
+          <div class="flex flex-wrap gap-1.5 text-xs font-mono">
+            <button onclick="filterLeadership('all')" id="leadTab_all" class="px-2.5 py-1 rounded bg-charcoal-900 text-white dark:bg-blue-600">All (7)</button>
+            <button onclick="filterLeadership('Executive Leadership')" id="leadTab_exec" class="px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800">Executive</button>
+            <button onclick="filterLeadership('Technical Organizations')" id="leadTab_org" class="px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800">Technical Orgs</button>
+            <button onclick="filterLeadership('Volunteering & Outreach')" id="leadTab_vol" class="px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800">Volunteering</button>
+          </div>
+        </div>
+        <div class="gsites-divider"></div>
+        <div id="leadershipGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+      </section>
+
+    </div>
+
+    <!-- ===================================================================
+         PAGE 5: CONTACT PAGE
+         Direct Institutional & Personal Contact Block + Centered
+         "Fill Up the Form Below" Inquiry Form
+         =================================================================== -->
+    <div id="pageView_contact" class="page-view hidden space-y-10">
+
+      <section id="contact" class="space-y-4">
+        <h2 class="text-2xl section-heading-red uppercase tracking-wide">
+          Contact Information
+        </h2>
+        <div class="gsites-divider"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2 text-sm">
+          <div class="p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900 space-y-2">
+            <h3 class="font-bold text-base text-slate-900 dark:text-white">Academic Affiliation &amp; Mailing Address</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+              <strong>Department of Electrical, Electronic and Communication Engineering (EECE)</strong><br/>
+              Military Institute of Science and Technology (MIST)<br/>
+              Mirpur Cantonment, Dhaka-1216, Bangladesh<br/>
+              Residence: Sabujbagh, Dhaka, Bangladesh
+            </p>
+          </div>
+
+          <div class="p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900 space-y-2.5">
+            <h3 class="font-bold text-base text-slate-900 dark:text-white">Direct Email &amp; Academic Profiles</h3>
+            <p class="font-mono text-xs sm:text-sm">
+              <strong>Email:</strong> <a href="mailto:anindyatirtha5@gmail.com" class="role-blue hover:underline">anindyatirtha5@gmail.com</a>
+              <button onclick="copyText('anindyatirtha5@gmail.com', 'Email address copied')" class="ml-2 px-2 py-0.5 rounded bg-slate-200 dark:bg-slate-800 text-[11px]">Copy</button>
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1 text-xs font-mono">
+              <a href="https://scholar.google.com/citations?hl=en&user=vTdeNjoAAAAJ&view_op=list_works&authuser=1&sortby=pubdate" target="_blank" rel="noopener noreferrer" class="role-blue underline">Google Scholar</a>
+              <span>•</span>
+              <a href="https://www.linkedin.com/in/anindya-chanda-tirtha-705a87417/" target="_blank" rel="noopener noreferrer" class="role-blue underline">LinkedIn</a>
+              <span>•</span>
+              <a href="https://github.com/Tirthaxd" target="_blank" rel="noopener noreferrer" class="role-blue underline">GitHub</a>
+            </div>
+            <p class="text-xs italic text-slate-500 pt-1">
+              "Interested in research collaborations, engineering opportunities, graduate studies, and meaningful technical discussions. I welcome opportunities to connect."
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact form -->
+      <section class="max-w-2xl mx-auto space-y-4">
+        <h2 class="text-xl sm:text-2xl font-bold text-center section-heading-red">
+          Fill Up the Form Below
+        </h2>
+        <div class="gsites-divider"></div>
+
+        <form id="contactForm" onsubmit="handleContactSubmit(event)" class="p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900 space-y-4 text-xs sm:text-sm shadow-sm">
+          <div>
+            <label for="senderName" class="block font-semibold text-slate-700 dark:text-slate-300 mb-1">Your Name &amp; Title *</label>
+            <input type="text" id="senderName" required placeholder="e.g., Prof. Martin W. Allen / Engineering Recruiter" class="w-full px-3.5 py-2.5 rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 focus:outline-none focus:border-blue-600" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="senderEmail" class="block font-semibold text-slate-700 dark:text-slate-300 mb-1">Your Email *</label>
+              <input type="email" id="senderEmail" required placeholder="name@institution.edu" class="w-full px-3.5 py-2.5 rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 focus:outline-none focus:border-blue-600" />
+            </div>
+            <div>
+              <label for="senderOrg" class="block font-semibold text-slate-700 dark:text-slate-300 mb-1">University / Organization</label>
+              <input type="text" id="senderOrg" placeholder="University / Lab / Company" class="w-full px-3.5 py-2.5 rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 focus:outline-none focus:border-blue-600" />
+            </div>
+          </div>
+
+          <div>
+            <label for="inquiryType" class="block font-semibold text-slate-700 dark:text-slate-300 mb-1">Subject / Inquiry Type *</label>
+            <select id="inquiryType" class="w-full px-3.5 py-2.5 rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 focus:outline-none focus:border-blue-600">
+              <option value="MSc / PhD Research Supervision &amp; Admissions">MSc / PhD Research Supervision &amp; Admissions</option>
+              <option value="Semiconductor / VLSI / Photonics Engineering Role">Semiconductor / VLSI / Photonics Engineering Role</option>
+              <option value="Research Collaboration (PCF-SPR / CMOS VLSI)">Research Collaboration (PCF-SPR / CMOS VLSI)</option>
+              <option value="General Academic Inquiry">General Academic Inquiry</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="senderMessage" class="block font-semibold text-slate-700 dark:text-slate-300 mb-1">Message *</label>
+            <textarea id="senderMessage" rows="4" required placeholder="Write your message here..." class="w-full px-3.5 py-2.5 rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 focus:outline-none focus:border-blue-600"></textarea>
+          </div>
+
+          <div class="flex items-center justify-between pt-2">
+            <button type="submit" class="px-6 py-2.5 rounded bg-[#8B1E1E] hover:bg-red-800 text-white font-semibold shadow transition-colors">
+              Submit Inquiry
+            </button>
+            <span class="text-xs font-mono text-slate-500">anindyatirtha5@gmail.com</span>
+          </div>
+        </form>
+
+        <div id="contactConfirmationBox" class="hidden p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 text-xs space-y-2">
+          <div class="font-bold text-emerald-900 dark:text-emerald-200 flex justify-between">
+            <span>✓ Inquiry Prepared for anindyatirtha5@gmail.com</span>
+            <button onclick="copyFormattedInquiry()" class="underline font-mono">Copy Text</button>
+          </div>
+          <pre id="contactPreviewText" class="whitespace-pre-wrap font-mono text-[11px] bg-white dark:bg-slate-900 p-2.5 rounded border border-emerald-200 dark:border-emerald-800"></pre>
+          <a id="contactMailtoLink" href="mailto:anindyatirtha5@gmail.com" class="inline-block px-3 py-1.5 rounded bg-emerald-700 text-white font-mono text-[11px]">Open in Email App ↗</a>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- =====================================================================
+       SIMPLE CONSISTENT FOOTER
+       ===================================================================== -->
+  <footer class="bg-charcoal-900 text-slate-300 border-t border-charcoal-700 py-6 text-xs no-print mt-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div class="font-mono">
+        <a href="mailto:anindyatirtha5@gmail.com" class="hover:text-[#5BC0EB]">anindyatirtha5@gmail.com</a>
+        <span class="mx-2 text-slate-500">|</span>
+        <span>Dhaka, Bangladesh</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 text-[11px] font-mono text-slate-400">
+        <button onclick="switchSitePage('about')" class="hover:text-white">About</button>
+        <button onclick="switchSitePage('cv')" class="hover:text-white">CV</button>
+        <button onclick="switchSitePage('publications')" class="hover:text-white">Publication and projects</button>
+        <button onclick="switchSitePage('certificates')" class="hover:text-white">Certificates</button>
+        <button onclick="switchSitePage('contact')" class="hover:text-white">Contact</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODALS (PROJECT CASE STUDY, LIGHTBOX, 3-PAGE CV READER, CMS)
+       ===================================================================== -->
+  <!-- Project Modal -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto no-print" role="dialog" aria-modal="true">
+    <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-700 max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-6 sm:p-8 space-y-5">
+      <div class="flex items-start justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div>
+          <span id="modalProjCategory" class="text-xs font-mono uppercase role-blue"></span>
+          <h3 id="modalProjTitle" class="text-xl font-bold section-heading-red mt-1"></h3>
+          <p id="modalProjTime" class="text-xs font-mono text-slate-500 mt-0.5"></p>
+        </div>
+        <button onclick="closeProjectModal()" aria-label="Close Case Study Modal" class="p-2 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">✕</button>
+      </div>
+      <div id="modalProjBody" class="space-y-4 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed"></div>
+      <div class="pt-3 border-t border-slate-200 dark:border-slate-800 flex justify-end">
+        <button onclick="closeProjectModal()" class="px-4 py-2 rounded bg-charcoal-900 dark:bg-blue-600 text-white text-xs font-mono font-semibold">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 no-print" role="dialog" aria-modal="true">
+    <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-700 max-w-4xl w-full max-h-[92vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="px-5 py-3.5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-4">
+        <div>
+          <h3 id="lightboxTitle" class="text-sm font-bold text-slate-900 dark:text-white"></h3>
+          <p id="lightboxMeta" class="text-xs font-mono text-slate-500 dark:text-slate-400"></p>
+        </div>
+        <button onclick="closeLightbox()" class="px-3 py-1.5 rounded bg-slate-100 dark:bg-slate-800 text-xs font-mono">Close [ESC]</button>
+      </div>
+      <div class="p-4 bg-slate-100 dark:bg-slate-950 flex-1 overflow-auto flex items-center justify-center">
+        <img id="lightboxImg" src="deans_list.webp" alt="Document preview" class="max-h-[75vh] w-auto object-contain rounded shadow" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Screen 3-Page CV Reader Modal -->
+  <div id="docCenterModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 no-print" role="dialog" aria-modal="true">
+    <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-700 max-w-4xl w-full max-h-[92vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="px-5 py-3.5 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h3 class="text-sm font-bold text-slate-900 dark:text-white">Academic Curriculum Vitae — Anindya Chanda Tirtha</h3>
+          <p class="text-xs font-mono text-slate-500">3-Page Academic CV • Updated Nov. 2026</p>
+        </div>
+        <div class="flex items-center gap-2 text-xs font-mono">
+          <button onclick="setModalCvPage(1)" id="modalCvBtn1" class="px-2.5 py-1 rounded bg-charcoal-900 text-white dark:bg-blue-600">Page 1</button>
+          <button onclick="setModalCvPage(2)" id="modalCvBtn2" class="px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800">Page 2</button>
+          <button onclick="setModalCvPage(3)" id="modalCvBtn3" class="px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800">Page 3</button>
+          <a href="Anindya_Chanda_Tirtha_CV.pdf" target="_blank" rel="noopener" class="px-2.5 py-1 rounded bg-[#8B1E1E] text-white">Download PDF</a>
+          <button onclick="closeDocumentCenter()" class="px-2.5 py-1 rounded bg-slate-200 dark:bg-slate-700">✕</button>
+        </div>
+      </div>
+      <div class="p-4 bg-slate-100 dark:bg-slate-950 flex-1 overflow-auto flex justify-center">
+        <img id="modalCvImg" src="cv1.webp" alt="Academic CV Reader" class="max-w-full h-auto object-contain rounded shadow-lg" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastNotification" class="fixed bottom-5 right-5 z-50 hidden px-4 py-3 rounded-lg bg-charcoal-900 text-white border border-white/15 shadow-xl text-xs font-mono flex items-center gap-2 no-print">
+    <span class="w-2 h-2 rounded-full bg-[#5BC0EB]"></span>
+    <span id="toastMessageText">Copied to clipboard</span>
+  </div>
+
+  <!-- =====================================================================
+       SCRIPTS & CENTRALIZED ASSET / DATA REGISTRY
+       ===================================================================== -->
+  <script src="main.js" defer></script>
+  <script src="fx.js" defer></script>
+</body>
+</html>
